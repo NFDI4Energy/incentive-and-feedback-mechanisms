@@ -1,0 +1,126 @@
+[
+  {
+    "code": "R",
+    "name": "Recognition and visibility",
+    "type": "Incentive",
+    "description": "Make contributions citable, attributable and visible so that data work earns reputation within the academic reward system.",
+    "mechanisms": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06"
+    ]
+  },
+  {
+    "code": "G",
+    "name": "Gamification and symbolic rewards",
+    "type": "Incentive",
+    "description": "Use quality labels, badges, points, levels and symbolic awards to signal artefact quality and acknowledge engagement and learning progress.",
+    "mechanisms": [
+      "M07",
+      "M08",
+      "M09",
+      "M10"
+    ]
+  },
+  {
+    "code": "S",
+    "name": "Social and community incentives",
+    "type": "Incentive",
+    "description": "Use networking, reciprocity, visible demand and reach into practice and policy to motivate sharing and collaboration.",
+    "mechanisms": [
+      "M11",
+      "M12",
+      "M13",
+      "M14"
+    ]
+  },
+  {
+    "code": "U",
+    "name": "Usability and effort reduction",
+    "type": "Incentive",
+    "description": "Lower the time and effort needed to contribute and re-use artefacts through simple workflows, interoperability tooling and re-use documentation.",
+    "mechanisms": [
+      "M15",
+      "M16",
+      "M17",
+      "M36"
+    ]
+  },
+  {
+    "code": "K",
+    "name": "Competence building and support",
+    "type": "Incentive",
+    "description": "Build RDM competence and reduce uncertainty through guidance, templates, training, personal expert support and legal guidance.",
+    "mechanisms": [
+      "M18",
+      "M19",
+      "M20"
+    ]
+  },
+  {
+    "code": "P",
+    "name": "Control and legal certainty",
+    "type": "Incentive",
+    "description": "Give providers control over who may access their artefacts, when and under which licence, reducing the perceived risks of sharing.",
+    "mechanisms": [
+      "M21"
+    ]
+  },
+  {
+    "code": "M",
+    "name": "Monetary and resource incentives",
+    "type": "Incentive",
+    "description": "Compensate the effort of data preparation through funding, resources or direct payment.",
+    "mechanisms": [
+      "M22",
+      "M23"
+    ]
+  },
+  {
+    "code": "N",
+    "name": "Normative and institutional levers",
+    "type": "Incentive",
+    "description": "Appeal to shared values and the mission of open research, and anchor open research outputs in mandates and institutional recognition.",
+    "mechanisms": [
+      "M24",
+      "M25"
+    ]
+  },
+  {
+    "code": "FQ",
+    "name": "Artefact-quality feedback",
+    "type": "Feedback",
+    "description": "Return information on the quality, gaps and usability of artefacts to providers via ratings, issue reports, discussions, peer review and automated checks.",
+    "mechanisms": [
+      "M26",
+      "M27",
+      "M28",
+      "M29",
+      "M30"
+    ]
+  },
+  {
+    "code": "FV",
+    "name": "Service feedback (voice)",
+    "type": "Feedback",
+    "description": "Give users channels to express needs and ideas regarding services and make visible how this input is handled.",
+    "mechanisms": [
+      "M31",
+      "M32",
+      "M33"
+    ]
+  },
+  {
+    "code": "FE",
+    "name": "Evaluation and monitoring feedback",
+    "type": "Feedback",
+    "description": "Systematically collect explicit and implicit feedback through surveys, interviews and usage analytics to evaluate and improve services.",
+    "mechanisms": [
+      "M34",
+      "M35"
+    ]
+  }
+]
