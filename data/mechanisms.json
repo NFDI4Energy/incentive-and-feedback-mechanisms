@@ -29,18 +29,11 @@
       "M01"
     ],
     "references": [
-      {
-        "label": "Colavizza et al. (2020)",
-        "url": "https://doi.org/10.1371/journal.pone.0230416"
-      },
-      {
-        "label": "DataCite Metadata Working Group (2021)",
-        "url": "https://doi.org/10.14454/3w3z-sa82"
-      },
-      {
-        "label": "Piwowar and Vision (2013)",
-        "url": "https://doi.org/10.7717/peerj.175"
-      }
+      "Colavizza et al. (2020)",
+      "DataCite Metadata Working Group (2021)",
+      "Fecher and Friesike (2013)",
+      "Hoffart et al. (2026)",
+      "Piwowar and Vision (2013)"
     ]
   },
   {
@@ -70,14 +63,8 @@
       "M02"
     ],
     "references": [
-      {
-        "label": "Brand et al. (2015)",
-        "url": "https://doi.org/10.1087/20150211"
-      },
-      {
-        "label": "Ross-Hellauer (2017)",
-        "url": "https://doi.org/10.12688/f1000research.11369.2"
-      }
+      "Brand et al. (2015)",
+      "Ross-Hellauer (2017)"
     ]
   },
   {
@@ -110,14 +97,8 @@
       "M03"
     ],
     "references": [
-      {
-        "label": "NFDI4Energy proposal",
-        "url": "https://doi.org/10.5281/zenodo.6772013"
-      },
-      {
-        "label": "Nov et al. (2014)",
-        "url": "https://doi.org/10.1371/journal.pone.0090375"
-      }
+      "NFDI4Energy proposal",
+      "Nov et al. (2014)"
     ]
   },
   {
@@ -150,10 +131,7 @@
       "M04"
     ],
     "references": [
-      {
-        "label": "Smith et al. (2018)",
-        "url": "https://doi.org/10.7717/peerj-cs.147"
-      }
+      "Smith et al. (2018)"
     ]
   },
   {
@@ -184,10 +162,7 @@
       "M05"
     ],
     "references": [
-      {
-        "label": "Gold (2020)",
-        "url": "https://doi.org/10.17605/OSF.IO/XPR2N"
-      }
+      "Gold (2020)"
     ]
   },
   {
@@ -250,14 +225,9 @@
       "M07"
     ],
     "references": [
-      {
-        "label": "Kidwell et al. (2016)",
-        "url": "https://doi.org/10.1371/journal.pbio.1002456"
-      },
-      {
-        "label": "NFDI4Energy proposal",
-        "url": "https://doi.org/10.5281/zenodo.6772013"
-      }
+      "Kidwell et al. (2016)",
+      "NFDI4Energy proposal",
+      "Uller (2023)"
     ]
   },
   {
@@ -294,26 +264,11 @@
       "M10"
     ],
     "references": [
-      {
-        "label": "Cheng and Vassileva (2006)",
-        "url": "https://doi.org/10.1007/s11257-006-9013-6"
-      },
-      {
-        "label": "Crowston and Prestopnik (2013)",
-        "url": "https://doi.org/10.1109/HICSS.2013.413"
-      },
-      {
-        "label": "Hamari et al. (2014)",
-        "url": "https://doi.org/10.1109/HICSS.2014.377"
-      },
-      {
-        "label": "NFDI4Energy proposal",
-        "url": "https://doi.org/10.5281/zenodo.6772013"
-      },
-      {
-        "label": "Ryan and Deci (2000)",
-        "url": "https://doi.org/10.1037/0003-066X.55.1.68"
-      }
+      "Cheng and Vassileva (2006)",
+      "Crowston and Prestopnik (2013)",
+      "Hamari et al. (2014)",
+      "NFDI4Energy proposal",
+      "Ryan and Deci (2000)"
     ]
   },
   {
@@ -347,18 +302,9 @@
       "M09"
     ],
     "references": [
-      {
-        "label": "Gallus (2017)",
-        "url": "https://doi.org/10.1287/mnsc.2016.2540"
-      },
-      {
-        "label": "Gold (2020)",
-        "url": "https://doi.org/10.17605/OSF.IO/XPR2N"
-      },
-      {
-        "label": "Rüfenacht et al. (2021)",
-        "url": "https://doi.org/10.1007/978-3-030-58278-4"
-      }
+      "Gallus (2017)",
+      "Gold (2020)",
+      "Rüfenacht et al. (2021)"
     ]
   },
   {
@@ -390,7 +336,9 @@
     "previous_ids": [
       "M11"
     ],
-    "references": []
+    "references": [
+      "Kerker et al. (2024)"
+    ]
   },
   {
     "id": "M11",
@@ -422,10 +370,8 @@
       "M13"
     ],
     "references": [
-      {
-        "label": "Speck et al. (2026)",
-        "url": "https://doi.org/10.5281/zenodo.18231310"
-      }
+      "Hoffart et al. (2026)",
+      "Speck et al. (2026)"
     ]
   },
   {
@@ -458,7 +404,9 @@
     "previous_ids": [
       "M14"
     ],
-    "references": []
+    "references": [
+      "Kerker et al. (2024)"
+    ]
   },
   {
     "id": "M13",
@@ -491,14 +439,10 @@
       "M16"
     ],
     "references": [
-      {
-        "label": "Frictionless Data (2022)",
-        "url": "https://specs.frictionlessdata.io/"
-      },
-      {
-        "label": "Wiese et al. (2019)",
-        "url": "https://doi.org/10.1016/j.apenergy.2018.11.097"
-      }
+      "Frictionless Data (2022)",
+      "Hoffart et al. (2026)",
+      "Uller (2023)",
+      "Wiese et al. (2019)"
     ]
   },
   {
@@ -530,7 +474,9 @@
     "previous_ids": [
       "M17"
     ],
-    "references": []
+    "references": [
+      "Kerker et al. (2024)"
+    ]
   },
   {
     "id": "M15",
@@ -561,7 +507,10 @@
     "previous_ids": [
       "M18"
     ],
-    "references": []
+    "references": [
+      "Hoffart et al. (2026)",
+      "Kerker et al. (2024)"
+    ]
   },
   {
     "id": "M16",
@@ -592,7 +541,9 @@
     "previous_ids": [
       "M19"
     ],
-    "references": []
+    "references": [
+      "Hoffart et al. (2026)"
+    ]
   },
   {
     "id": "M17",
@@ -621,7 +572,9 @@
     "previous_ids": [
       "M20"
     ],
-    "references": []
+    "references": [
+      "Kerker et al. (2024)"
+    ]
   },
   {
     "id": "M18",
@@ -679,10 +632,7 @@
       "M36"
     ],
     "references": [
-      {
-        "label": "NFDI4Energy proposal",
-        "url": "https://doi.org/10.5281/zenodo.6772013"
-      }
+      "NFDI4Energy proposal"
     ]
   },
   {
@@ -711,7 +661,9 @@
     "previous_ids": [
       "M22"
     ],
-    "references": []
+    "references": [
+      "Hoffart et al. (2026)"
+    ]
   },
   {
     "id": "M21",
@@ -744,22 +696,11 @@
       "M23"
     ],
     "references": [
-      {
-        "label": "Abeler and Nosenzo (2014)",
-        "url": "https://doi.org/10.1007/s10683-014-9397-9"
-      },
-      {
-        "label": "Brüggen et al. (2011)",
-        "url": "https://doi.org/10.2501/IJMR-53-3-369-390"
-      },
-      {
-        "label": "Callegaro et al. (2014)",
-        "url": "https://doi.org/10.1002/9781118763520"
-      },
-      {
-        "label": "Gneezy et al. (2011)",
-        "url": "https://doi.org/10.1257/jep.25.4.191"
-      }
+      "Abeler and Nosenzo (2014)",
+      "Brüggen et al. (2011)",
+      "Callegaro et al. (2014)",
+      "Gneezy et al. (2011)",
+      "Krawczyk (2011)"
     ]
   },
   {
@@ -790,10 +731,8 @@
       "M24"
     ],
     "references": [
-      {
-        "label": "Nov et al. (2014)",
-        "url": "https://doi.org/10.1371/journal.pone.0090375"
-      }
+      "Fecher and Friesike (2013)",
+      "Nov et al. (2014)"
     ]
   },
   {
@@ -824,7 +763,9 @@
     "previous_ids": [
       "M25"
     ],
-    "references": []
+    "references": [
+      "Hoffart et al. (2026)"
+    ]
   },
   {
     "id": "M24",
@@ -854,22 +795,10 @@
       "M26"
     ],
     "references": [
-      {
-        "label": "Hu et al. (2009)",
-        "url": "https://doi.org/10.1145/1562764.1562800"
-      },
-      {
-        "label": "Jöns and Bungard (2018)",
-        "url": "https://doi.org/10.1007/978-3-658-20759-5"
-      },
-      {
-        "label": "Pagano and Maalej (2013)",
-        "url": "https://doi.org/10.1109/RE.2013.6636712"
-      },
-      {
-        "label": "Steur and Seiter (2021)",
-        "url": "https://doi.org/10.1007/s11573-020-01009-6"
-      }
+      "Hu et al. (2009)",
+      "Jöns and Bungard (2018)",
+      "Pagano and Maalej (2013)",
+      "Steur and Seiter (2021)"
     ]
   },
   {
@@ -903,14 +832,9 @@
       "M27"
     ],
     "references": [
-      {
-        "label": "Smith et al. (2018)",
-        "url": "https://doi.org/10.7717/peerj-cs.147"
-      },
-      {
-        "label": "Speck et al. (2026)",
-        "url": "https://doi.org/10.5281/zenodo.18231310"
-      }
+      "Smith et al. (2018)",
+      "Speck et al. (2026)",
+      "Uller (2023)"
     ]
   },
   {
@@ -942,10 +866,7 @@
       "M28"
     ],
     "references": [
-      {
-        "label": "Curtis (2015)",
-        "url": "https://doi.org/10.1177/1075547015609322"
-      }
+      "Curtis (2015)"
     ]
   },
   {
@@ -976,10 +897,8 @@
       "M29"
     ],
     "references": [
-      {
-        "label": "Ross-Hellauer (2017)",
-        "url": "https://doi.org/10.12688/f1000research.11369.2"
-      }
+      "Ross-Hellauer (2017)",
+      "Uller (2023)"
     ]
   },
   {
@@ -1009,14 +928,10 @@
       "M30"
     ],
     "references": [
-      {
-        "label": "Jöns and Bungard (2018)",
-        "url": "https://doi.org/10.1007/978-3-658-20759-5"
-      },
-      {
-        "label": "Kluger and DeNisi (1996)",
-        "url": "https://doi.org/10.1037/0033-2909.119.2.254"
-      }
+      "Jöns and Bungard (2018)",
+      "Kerker et al. (2024)",
+      "Kluger and DeNisi (1996)",
+      "Uller (2023)"
     ]
   },
   {
@@ -1047,18 +962,9 @@
       "M31"
     ],
     "references": [
-      {
-        "label": "Jöns and Bungard (2018)",
-        "url": "https://doi.org/10.1007/978-3-658-20759-5"
-      },
-      {
-        "label": "Schaefer et al. (2021)",
-        "url": "https://doi.org/10.1007/978-3-030-58278-4"
-      },
-      {
-        "label": "Seyff et al. (2014)",
-        "url": "https://doi.org/10.1145/2593902.2593927"
-      }
+      "Jöns and Bungard (2018)",
+      "Schaefer et al. (2021)",
+      "Seyff et al. (2014)"
     ]
   },
   {
@@ -1090,14 +996,8 @@
       "M32"
     ],
     "references": [
-      {
-        "label": "Jöns and Bungard (2018)",
-        "url": "https://doi.org/10.1007/978-3-658-20759-5"
-      },
-      {
-        "label": "NFDI4Energy proposal",
-        "url": "https://doi.org/10.5281/zenodo.6772013"
-      }
+      "Jöns and Bungard (2018)",
+      "NFDI4Energy proposal"
     ]
   },
   {
@@ -1133,10 +1033,8 @@
       "M33"
     ],
     "references": [
-      {
-        "label": "Jöns and Bungard (2018)",
-        "url": "https://doi.org/10.1007/978-3-658-20759-5"
-      }
+      "Jöns and Bungard (2018)",
+      "Uller (2023)"
     ]
   },
   {
@@ -1172,18 +1070,11 @@
       "M34"
     ],
     "references": [
-      {
-        "label": "Jöns and Bungard (2018)",
-        "url": "https://doi.org/10.1007/978-3-658-20759-5"
-      },
-      {
-        "label": "NFDI4Energy proposal",
-        "url": "https://doi.org/10.5281/zenodo.6772013"
-      },
-      {
-        "label": "Rotman et al. (2012)",
-        "url": "https://doi.org/10.1145/2145204.2145238"
-      }
+      "Jöns and Bungard (2018)",
+      "Levontin et al. (2018)",
+      "NFDI4Energy proposal",
+      "Rotman et al. (2012)",
+      "Schöps (2021)"
     ]
   },
   {
@@ -1217,10 +1108,7 @@
       "M35"
     ],
     "references": [
-      {
-        "label": "NFDI4Energy proposal",
-        "url": "https://doi.org/10.5281/zenodo.6772013"
-      }
+      "NFDI4Energy proposal"
     ]
   }
 ]

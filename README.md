@@ -11,6 +11,7 @@ Catalogue of 33 incentive and feedback mechanisms for research data services, co
 | `data/mechanisms.json` | All mechanisms with description, classification, sources (with links), theoretical foundation and application in NFDI4Energy (**source of truth**) |
 | `data/id_mapping_v1_to_v2.json` | Mapping of the mechanism IDs of version 1 (36 mechanisms) to version 2 (33 mechanisms) |
 | `data/categories.json` | The eleven categories (eight incentive, three feedback) |
+| `data/references.json` | Full citations and links of all cited works |
 | `data/raw_items.json` | Raw items from interviews, platforms and literature and their assignment to mechanisms |
 | `data/*.csv` | CSV exports, generated with `python scripts/export_csv.py` |
 | `index.html` | GitHub Page (static, no build step) |

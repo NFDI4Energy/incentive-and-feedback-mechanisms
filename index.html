@@ -51,7 +51,16 @@ tbody tr.open{background:var(--light)}
 .card h3{margin:0 0 4px;font-size:1rem}
 .card .code{font-weight:700;color:var(--teal)}
 .card p{margin:6px 0;font-size:.9rem}
-.card a{color:inherit;cursor:pointer;text-decoration:underline dotted}
+.mlabel{margin:10px 0 4px;font-weight:600;font-size:.85rem}
+.mlist{margin:0;padding-left:18px;font-size:.88rem}
+.mlist li{cursor:pointer;margin:2px 0}
+.mlist li:hover{color:var(--teal)}
+.legend{border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin-bottom:12px;background:var(--band);font-size:.85rem}
+.legend summary{cursor:pointer;font-weight:600}
+.legend dl{display:grid;grid-template-columns:170px 1fr;gap:4px 14px;margin:8px 0 2px}
+.legend dt{font-weight:600;color:var(--muted)}.legend dd{margin:0}
+.refs{margin:0;padding-left:18px;overflow-wrap:anywhere}.refs li{margin-bottom:4px}
+@media (max-width:640px){.legend dl{grid-template-columns:1fr}}
 .prose{max-width:860px}
 .prose table{margin:10px 0 20px}
 footer{margin:40px 0 30px;color:var(--muted);font-size:.82rem}
@@ -77,14 +86,19 @@ footer{margin:40px 0 30px;color:var(--muted);font-size:.82rem}
 <label>Search<input id="f-q" type="search" placeholder="e.g. DOI, badge, survey"></label>
 <label>Function<select id="f-function"></select></label>
 <label>Category<select id="f-category"></select></label>
-<label>Target group<select id="f-group"></select></label>
-<label>Lifecycle phase<select id="f-lc"></select></label>
+<label>Research lifecycle phase<select id="f-lc"></select></label>
 </div>
+<details class="legend" open><summary>Legend</summary>
+<dl>
+<dt>Function</dt><dd><b>Incentive</b> – motivates a desired behaviour (e.g. sharing, improving or re-using artefacts). <b>Feedback</b> – collects or returns information about artefacts or services. <b>Hybrid</b> – both.</dd>
+<dt>Category</dt><dd>Dominant behavioural mechanism; codes in brackets: R Recognition and visibility · G Gamification and symbolic rewards · S Social and community incentives · E Effort reduction · CB Competence building and support · CT Control and trust · M Monetary and resource incentives · N Normative and institutional levers · FQ Artefact-quality feedback · FV Service feedback (voice) · FE Evaluation and monitoring feedback. See the tab “Categories”.</dd>
+<dt>Research lifecycle phase</dt><dd>Phases of the research data lifecycle in which the mechanism takes effect: Planning · Production · Analysis · Storage · Access · Re-Use (<a href="https://ukdataservice.ac.uk/learning-hub/data-producer-support/foundations-of-research-data-management/data-lifecycle/" target="_blank" rel="noopener">UK Data Service</a>).</dd>
+</dl></details>
 <div class="bar"><span id="count"></span><span class="dl"><button id="reset">Reset filters</button> <a href="data/mechanisms.csv" download>CSV</a> <a href="data/mechanisms.json" download>JSON</a></span></div>
 <div class="tablebox"><table id="t">
 <thead><tr>
-<th data-k="id">ID</th><th data-k="title">Mechanism</th><th data-k="function">Function</th><th data-k="category">Cat.</th>
-<th data-k="target_groups" class="hide-sm">Target groups</th><th data-k="lifecycle_phases" class="hide-sm">Lifecycle phases</th>
+<th data-k="id">ID</th><th data-k="title">Mechanism</th><th data-k="function">Function</th><th data-k="catname">Category</th>
+<th data-k="lifecycle_phases" class="hide-sm">Research lifecycle phases</th>
 </tr></thead><tbody></tbody></table></div>
 </section>
 
@@ -99,13 +113,11 @@ footer{margin:40px 0 30px;color:var(--muted);font-size:.82rem}
 
 <section id="tab-about" class="hidden prose">
 <h2>Classification</h2>
-<p>Each mechanism is described by five attributes:</p>
+<p>Each mechanism is described by three attributes:</p>
 <table><thead><tr><th>Attribute</th><th>Values</th></tr></thead><tbody>
 <tr><td>Function</td><td>Incentive (motivates a behaviour) · Feedback (collects or returns information about artefacts or services) · Hybrid (both)</td></tr>
 <tr><td>Category</td><td>Dominant behavioural mechanism, see the tab “Categories” (R, G, S, E, CB, CT, M, N, FQ, FV, FE)</td></tr>
-<tr><td>Target behaviour</td><td>T1 Share artefacts · T2 Improve quality/metadata · T3 Use or re-use · T4 Give feedback · T5 Participate/collaborate · T6 Build RDM competence</td></tr>
-<tr><td>Target group</td><td>R-P researchers as providers · R-U researchers as users · DEV service operators · CIT citizens · IND industry · OTH other stakeholders (e.g. data journalists)</td></tr>
-<tr><td>Lifecycle phase</td><td>Planning · Production · Analysis · Storage · Access · Re-Use (<a href="https://ukdataservice.ac.uk/learning-hub/data-producer-support/foundations-of-research-data-management/data-lifecycle/">research data lifecycle, UK Data Service</a>)</td></tr>
+<tr><td>Research lifecycle phase</td><td>Planning · Production · Analysis · Storage · Access · Re-Use (<a href="https://ukdataservice.ac.uk/learning-hub/data-producer-support/foundations-of-research-data-management/data-lifecycle/">research data lifecycle, UK Data Service</a>)</td></tr>
 </tbody></table>
 <p>Evidence of effectiveness, implementation effort and suitability for the individual services are not rated here; they are assessed together with the service teams in Deliverable D1.2.1.2.</p>
 <h2>Method in brief</h2>
@@ -120,39 +132,39 @@ footer{margin:40px 0 30px;color:var(--muted);font-size:.82rem}
 </main>
 
 <script>
-let M=[],C=[],RAW=[],CAT={},sortK='id',sortDir=1,openId=null;
+let M=[],C=[],RAW=[],REFS=[],REF={},CAT={},sortK='id',sortDir=1,openId=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const get=(m,k)=>Array.isArray(m[k])?m[k].join(', '):m[k];
+const get=(m,k)=>k==='catname'?(CAT[m.category]?.name||''):Array.isArray(m[k])?m[k].join(', '):m[k];
 
 function opts(sel,vals,all='All'){sel.innerHTML=`<option value="">${all}</option>`+vals.map(v=>Array.isArray(v)?v:[v,v]).map(v=>`<option value="${esc(v[0])}">${esc(v[1])}</option>`).join('')}
 
 function filtered(){
-  const q=$('#f-q').value.trim().toLowerCase(),fn=$('#f-function').value,ca=$('#f-category').value,gr=$('#f-group').value,lc=$('#f-lc').value;
-  return M.filter(m=>(!fn||m.function===fn)&&(!ca||m.category===ca)&&(!gr||m.target_groups.includes(gr))&&
+  const q=$('#f-q').value.trim().toLowerCase(),fn=$('#f-function').value,ca=$('#f-category').value,lc=$('#f-lc').value;
+  return M.filter(m=>(!fn||m.function===fn)&&(!ca||m.category===ca)&&
     (!lc||m.lifecycle_phases.includes(lc))&&(!q||JSON.stringify(m).toLowerCase().includes(q)));
 }
-function linkify(t,refs){let h=esc(t);(refs||[]).forEach(r=>{const a=`<a href="${esc(r.url)}" target="_blank" rel="noopener">`;
+function linkify(t,labels){let h=esc(t);(labels||[]).map(l=>REF[l]).filter(r=>r&&r.url).forEach(r=>{const a=`<a href="${esc(r.url)}" target="_blank" rel="noopener">`;
   [r.label,r.label.replace(/ \((\d{4})\)$/,', $1')].forEach((l,i)=>{if(i&&l===r.label)return;l=esc(l);h=h.split(l).join(a+l+'</a>')})});return h}
 function detail(m){
+  const refs=(m.references||[]).map(l=>REF[l]).filter(Boolean);
   const s=m.sources, src=[['Interviews',s.interviews],['Platforms/services',s.platforms],['Literature',s.literature]].filter(x=>x[1]&&x[1]!=='–')
     .map(x=>`<p><b>${x[0]}:</b> ${linkify(x[1],m.references)}</p>`).join('');
   const raws=RAW.filter(r=>r.mechanisms.includes(m.id)).length;
-  return `<tr class="detail"><td colspan="6"><dl class="dgrid">
+  return `<tr class="detail"><td colspan="5"><dl class="dgrid">
   <dt>${esc(m.id)}</dt><dd><b>${esc(m.title)}</b></dd>
   <dt>Description</dt><dd>${esc(m.description)}</dd>
-  <dt>Classification</dt><dd>${esc(m.function)} · ${esc(m.category)} – ${esc(CAT[m.category]?.name)}<br>
-  Target behaviour: ${m.target_behaviours.map(x=>`<span class="chip">${esc(x)}</span>`).join('')} Target groups: ${m.target_groups.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}<br>
-  Lifecycle: ${esc(m.lifecycle_phases.join(', '))}</dd>
+  <dt>Classification</dt><dd>Function: ${esc(m.function)} · Category: ${esc(CAT[m.category]?.name)} (${esc(m.category)})<br>
+  Research lifecycle phases: ${esc(m.lifecycle_phases.join(', '))}</dd>
   ${m.theoretical_foundation?`<dt>Theoretical foundation</dt><dd>${linkify(m.theoretical_foundation,m.references)}</dd>`:''}
   <dt>Sources</dt><dd>${src}<p style="color:var(--muted)">${raws} raw item(s) assigned – see “Sources &amp; raw items”.</p></dd>
-  <dt>Application in NFDI4Energy</dt><dd>${esc(m.application_nfdi4energy)}</dd></dl></td></tr>`;
+  <dt>Application in NFDI4Energy</dt><dd>${esc(m.application_nfdi4energy)}</dd>
+  ${refs.length?`<dt>References</dt><dd><ul class="refs">${refs.map(r=>`<li>${esc(r.citation)}${r.url?` <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.url.replace(/^https?:\/\//,''))}</a>`:''}</li>`).join('')}</ul></dd>`:''}</dl></td></tr>`;
 }
 function render(){
   const rows=filtered().sort((a,b)=>{const x=String(get(a,sortK)),y=String(get(b,sortK));return (x>y?1:x<y?-1:0)*sortDir});
   $('#t tbody').innerHTML=rows.map(m=>`<tr class="row${m.id===openId?' open':''}" data-id="${m.id}" tabindex="0">
-   <td>${m.id}</td><td>${esc(m.title)}</td><td>${esc(m.function)}</td><td title="${esc(CAT[m.category]?.name)}">${esc(m.category)}</td>
-   <td class="hide-sm">${esc(m.target_groups.join(', '))}</td><td class="hide-sm">${esc(m.lifecycle_phases.join(', '))}</td></tr>`
+   <td>${m.id}</td><td>${esc(m.title)}</td><td>${esc(m.function)}</td><td>${esc(CAT[m.category]?.name)} (${esc(m.category)})</td><td class="hide-sm">${esc(m.lifecycle_phases.join(', '))}</td></tr>`
    +(m.id===openId?detail(m):'')).join('');
   $('#count').textContent=`${rows.length} of ${M.length} mechanisms`;
   document.querySelectorAll('#t th').forEach(th=>th.setAttribute('aria-sort',th.dataset.k===sortK?(sortDir>0?'ascending':'descending'):'none'));
@@ -161,36 +173,35 @@ function render(){
 function renderRaw(){
   const q=$('#r-q').value.trim().toLowerCase(),ty=$('#r-type').value;
   const rows=RAW.filter(r=>(!ty||r.source_type===ty)&&(!q||JSON.stringify(r).toLowerCase().includes(q)));
-  $('#rt tbody').innerHTML=rows.map(r=>`<tr><td>${esc(r.source_type[0])}</td><td>${esc(r.source)}</td><td>${esc(r.raw_item)}</td>
+  $('#rt tbody').innerHTML=rows.map(r=>`<tr><td>${esc(r.source_type[0])}</td><td>${r.url&&!REFS.some(x=>r.source.includes(x.label))?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.source)}</a>`:linkify(r.source,REFS.map(x=>x.label))}</td><td>${esc(r.raw_item)}</td>
    <td>${r.mechanisms.map(id=>`<a href="#${id}" class="chip">${id}</a>`).join('')}</td></tr>`).join('');
   $('#rcount').textContent=`${rows.length} of ${RAW.length} raw items`;
 }
 function tab(t){document.querySelectorAll('nav.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===t));
   ['mech','cat','raw','about'].forEach(x=>$('#tab-'+x).classList.toggle('hidden',x!==t));}
-function open(id){tab('mech');openId=id;['#f-q','#f-function','#f-category','#f-group','#f-lc'].forEach(s=>$(s).value='');render();
+function open(id){tab('mech');openId=id;['#f-q','#f-function','#f-category','#f-lc'].forEach(s=>$(s).value='');render();
   const r=document.querySelector(`tr[data-id="${id}"]`);r&&r.scrollIntoView({block:'center'});}
 function writeHash(){try{history.replaceState(null,'',openId?'#'+openId:location.pathname+location.search)}catch(e){}}
 
-Promise.all(['data/mechanisms.json','data/categories.json','data/raw_items.json'].map(u=>fetch(u).then(r=>r.json()))).then(([m,c,r])=>{
-  M=m;C=c;RAW=r;c.forEach(x=>CAT[x.code]=x);
+Promise.all(['data/mechanisms.json','data/categories.json','data/raw_items.json','data/references.json'].map(u=>fetch(u).then(r=>r.json()))).then(([m,c,r,f])=>{
+  M=m;C=c;RAW=r;REFS=f;f.forEach(x=>REF[x.label]=x);c.forEach(x=>CAT[x.code]=x);
   opts($('#f-function'),['Incentive','Feedback','Hybrid']);
   opts($('#f-category'),c.map(x=>[x.code,`${x.code} – ${x.name}`]));
-  opts($('#f-group'),[['R-P','R-P – researchers as providers'],['R-U','R-U – researchers as users'],['DEV','DEV – service operators'],['CIT','CIT – citizens'],['IND','IND – industry'],['OTH','OTH – other stakeholders']]);
   opts($('#f-lc'),['Planning','Production','Analysis','Storage','Access','Re-Use']);
   opts($('#r-type'),[...new Set(r.map(x=>x.source_type))]);
   $('#cards').innerHTML=c.map(x=>`<div class="card"><h3><span class="code">${x.code}</span> ${esc(x.name)}</h3>
     <div style="font-size:.8rem;color:var(--muted)">${x.type} · ${x.mechanisms.length} mechanism(s)</div><p>${esc(x.description)}</p>
-    <p>${x.mechanisms.map(id=>`<a data-open="${id}">${id} ${esc(M.find(z=>z.id===id).title)}</a>`).join('<br>')}</p></div>`).join('');
+    <p class="mlabel">Mechanisms:</p><ul class="mlist">${x.mechanisms.map(id=>`<li data-open="${id}" tabindex="0">${id} – ${esc(M.find(z=>z.id===id).title)}</li>`).join('')}</ul></div>`).join('');
   const h=location.hash.slice(1); if(/^M\d\d$/.test(h)) open(h); else render();
   renderRaw();
 }).catch(e=>{$('#count').textContent='Could not load data ('+e.message+'). Open the page via a web server or GitHub Pages.'});
 
 document.querySelectorAll('.filters select,.filters input').forEach(el=>el.addEventListener('input',()=>{el.id.startsWith('r-')?renderRaw():render()}));
-$('#reset').onclick=()=>{['#f-q','#f-function','#f-category','#f-group','#f-lc'].forEach(s=>$(s).value='');openId=null;render()};
+$('#reset').onclick=()=>{['#f-q','#f-function','#f-category','#f-lc'].forEach(s=>$(s).value='');openId=null;render()};
 document.querySelectorAll('#t th').forEach(th=>th.onclick=()=>{sortDir=sortK===th.dataset.k?-sortDir:1;sortK=th.dataset.k;render()});
 $('#t tbody').addEventListener('click',e=>{const r=e.target.closest('tr.row');if(!r)return;openId=openId===r.dataset.id?null:r.dataset.id;render()});
 $('#t tbody').addEventListener('keydown',e=>{if(e.key==='Enter'){const r=e.target.closest('tr.row');if(r){openId=openId===r.dataset.id?null:r.dataset.id;render()}}});
-document.addEventListener('click',e=>{const a=e.target.closest('[data-open],#rt a');if(!a)return;e.preventDefault();open(a.dataset.open||a.getAttribute('href').slice(1))});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-open],#rt a.chip');if(!a)return;e.preventDefault();open(a.dataset.open||a.getAttribute('href').slice(1))});
 document.querySelectorAll('nav.tabs button').forEach(b=>b.onclick=()=>tab(b.dataset.tab));
 </script>
 </body>
