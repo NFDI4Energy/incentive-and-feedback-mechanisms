@@ -1,144 +1,144 @@
 source_type,source,raw_item,mechanisms
-Interview material,EI16,Legal obligation to return measurement data (Geological Data Act),M25
-Interview material,EI16,"'Willingness hurdle, not technical hurdle' – human incentives needed",M15; M24
-Interview material,EI16,Prescribed European data and metadata format simplifies sharing,M16
-Interview material,EI16,From competition thinking to opportunity thinking; new cooperation,M11
-Interview material,EI16,Funder (DFG) as steering vehicle: FAIR data as funding condition,M25
+Interview material,EI16,Legal obligation to return measurement data (Geological Data Act),M23
+Interview material,EI16,"'Willingness hurdle, not technical hurdle' – human incentives needed",M13; M22
+Interview material,EI16,Prescribed European data and metadata format simplifies sharing,M13
+Interview material,EI16,From competition thinking to opportunity thinking; new cooperation,M10
+Interview material,EI16,Funder (DFG) as steering vehicle: FAIR data as funding condition,M23
 Interview material,EI16,Citation option for datasets; frequent use signals importance,M01; M03; M05
-Interview material,EI16,Quality management and versioning are 'the most important',M07; M27; M29
-Interview material,EI04,DFG requirements as tipping point ('now everyone must'),M25
-Interview material,EI04,Withholding knowledge for later industry contracts (research economics),M21; M25
-Interview material,EI04,Argument: research was publicly funded,M24
+Interview material,EI16,Quality management and versioning are 'the most important',M07; M25; M27
+Interview material,EI04,DFG requirements as tipping point ('now everyone must'),M23
+Interview material,EI04,Withholding knowledge for later industry contracts (research economics),M18; M23
+Interview material,EI04,Argument: research was publicly funded,M22
 Interview material,EI04,Releasing data increases citations of the related paper,M01; M05
-Interview material,EI04,Reputation and continued contact with the data owner,M02; M06; M11
-Interview material,EI04,"University prescribes repository for collaborative research centres (critical mass, reference case)",M25
-Interview material,EI04,Convinced by a colleague; peer persuasion,M24
+Interview material,EI04,Reputation and continued contact with the data owner,M02; M06; M10
+Interview material,EI04,"University prescribes repository for collaborative research centres (critical mass, reference case)",M23
+Interview material,EI04,Convinced by a colleague; peer persuasion,M22
 Interview material,EI09,"Dataset names the project, not the person ('leave footprints')",M02
-Interview material,EI09,Publicly funded – no reason to withhold ('sandbox behaviour'),M24
-Interview material,EI09,Preparing data so that it is useful for others is a lot of work,M15; M19; M22
-Interview material,EI09,Every EU project must feed data in,M25
-Interview material,EI09,Tools for companies that feed in their own data (win-win),M12
-Interview material,EI11,Primary data only for colleagues who can interpret them,M21
-Interview material,EI11,Common parameter files with a standards institute enable wide re-use,M16
-Interview material,EI05,Would share if GDPR and anonymisation rules were known,M18; M20
-Interview material,EI05,Would share if AI transcription makes preparation easy,M15
-Interview material,EI05,Needs the chance that data are ever accessed; repositories are confusing,M01; M03; M13
-Interview material,EI05,Closed RDM course would be welcome,M10; M18
+Interview material,EI09,Publicly funded – no reason to withhold ('sandbox behaviour'),M22
+Interview material,EI09,Preparing data so that it is useful for others is a lot of work,M13; M16; M20
+Interview material,EI09,Every EU project must feed data in,M23
+Interview material,EI09,Tools for companies that feed in their own data (win-win),M22
+Interview material,EI11,Primary data only for colleagues who can interpret them,M18
+Interview material,EI11,Common parameter files with a standards institute enable wide re-use,M13
+Interview material,EI05,Would share if GDPR and anonymisation rules were known,M15; M17
+Interview material,EI05,Would share if AI transcription makes preparation easy,M13
+Interview material,EI05,Needs the chance that data are ever accessed; repositories are confusing,M01; M03; M11
+Interview material,EI05,Closed RDM course would be welcome,M08; M15
 Interview material,EI01,Being mentioned for (unpaid) data preparation,M02; M05
-Interview material,EI01,"Follow-up funding (e.g. half position, student assistant) for preparation",M22
-Interview material,EI01,"Concrete prospect of use, incl. teaching and student theses",M03; M04; M13
+Interview material,EI01,"Follow-up funding (e.g. half position, student assistant) for preparation",M20
+Interview material,EI01,"Concrete prospect of use, incl. teaching and student theses",M03; M04; M11
 Interview material,EI01,Co-authorship only if re-use continues one's research question,M05
-Interview material,EI01,Transformative research orientation increases willingness to share,M14; M24
-Interview material,EI01,Fear that re-users do not appreciate the effort,M05; M09; M26
-Interview material,EI03,"Free, long-term storage; repository not used because only temporarily free",M36
-Interview material,EI03,Funder expectations of replicability; EU-recommended repositories,M25
-Interview material,EI03,Known repositories with DOI and preprint upload,M01; M15
-Interview material,EI03,Link to industry and politics; access for practitioners,M14
-Interview material,EI03,Overview of who works on what; contact and networking,M11
-Interview material,EI14,Documentation of answered and still open research questions per dataset,M17; M27
-Interview material,EI14,Guideline at the start of data collection for long-term usability,M18
-Interview material,EI14,Funder and journals expect upload to repositories,M25
+Interview material,EI01,Transformative research orientation increases willingness to share,M12; M22
+Interview material,EI01,Fear that re-users do not appreciate the effort,M05; M09; M24
+Interview material,EI03,"Free, long-term storage; repository not used because only temporarily free",M19
+Interview material,EI03,Funder expectations of replicability; EU-recommended repositories,M23
+Interview material,EI03,Known repositories with DOI and preprint upload,M01; M13
+Interview material,EI03,Link to industry and politics; access for practitioners,M12
+Interview material,EI03,Overview of who works on what; contact and networking,M10
+Interview material,EI14,Documentation of answered and still open research questions per dataset,M14; M25
+Interview material,EI14,Guideline at the start of data collection for long-term usability,M15
+Interview material,EI14,Funder and journals expect upload to repositories,M23
 Interview material,EI06&07,Data journals (e.g. Data in Brief) for citable data descriptions,M05
-Interview material,EI06&07,Willing to share aggregated rather than granular data,M21
-Interview material,EI06&07,Non-commercial licence and legal certainty would reduce concerns,M20; M21
-Interview material,EI06&07,"If others share, a re-thinking would take place",M12
-Interview material,EI06&07,Tax-funded data should be public; mandatory publication in a funding call,M24; M25
-Interview material,EI06&07,Preparation costs priced into the proposal when publication is mandatory,M22; M25
+Interview material,EI06&07,Willing to share aggregated rather than granular data,M18
+Interview material,EI06&07,Non-commercial licence and legal certainty would reduce concerns,M17; M18
+Interview material,EI06&07,"If others share, a re-thinking would take place",M22
+Interview material,EI06&07,Tax-funded data should be public; mandatory publication in a funding call,M22; M23
+Interview material,EI06&07,Preparation costs priced into the proposal when publication is mandatory,M20; M23
 Interview material,EI02,Modellers document to make their model known,M03; M09
 Interview material,EI02,Fame/recognition for oneself or the institution (e.g. well-known data portals),M09
-Interview material,EI02,Knowing that 30 municipal utilities would use it,M03; M13
-Interview material,EI02,Dedicated (sub-)project for preparation,M22
-Interview material,EI08,Ease of use is the most important incentive,M15
-Interview material,EI08,"Zenodo: simple, DOI – but no feedback ('vacuum'); wish for interaction",M01; M26; M28
+Interview material,EI02,Knowing that 30 municipal utilities would use it,M03; M11
+Interview material,EI02,Dedicated (sub-)project for preparation,M20
+Interview material,EI08,Ease of use is the most important incentive,M13
+Interview material,EI08,"Zenodo: simple, DOI – but no feedback ('vacuum'); wish for interaction",M01; M24; M26
 Interview material,EI08,"Dataset citation would be an incentive, though not the most relevant",M01; M05
-Interview material,EI08,Standard conversions between energy data formats,M16
-Interview material,EI10,Only with project resources; service work not funded by research funding logic,M22
-Interview material,EI10,Release of processing scripts with cleaned data,M16; M17
-Interview material,EI10,Admin responding to inconsistency reports creates trust,M27; M33
-Interview material,EI12,No person hours for RDM; 'what is not fundable is not done',M22
-Interview material,EI12,Contact person / 'manpower with knowledge',M19
-Interview material,EI12,Fixed-term contracts reduce return on learning RDM,M18; M25
-Interview material,Challenge analysis,Trust: who maintains the platform long-term?,M33; M36
-Interview material,Challenge analysis,Convincing narrative and arguments for sceptics,M24
-Interview material,Challenge analysis,Profile maintenance effort; critical mass needed,M06; M11
+Interview material,EI08,Standard conversions between energy data formats,M13
+Interview material,EI10,Only with project resources; service work not funded by research funding logic,M20
+Interview material,EI10,Release of processing scripts with cleaned data,M13; M14
+Interview material,EI10,Admin responding to inconsistency reports creates trust,M25; M31
+Interview material,EI12,No person hours for RDM; 'what is not fundable is not done',M20
+Interview material,EI12,Contact person / 'manpower with knowledge',M16
+Interview material,EI12,Fixed-term contracts reduce return on learning RDM,M15; M23
+Interview material,Challenge analysis,Trust: who maintains the platform long-term?,M19; M31
+Interview material,Challenge analysis,Convincing narrative and arguments for sceptics,M22
+Interview material,Challenge analysis,Profile maintenance effort; critical mass needed,M06; M10
 Interview material,Challenge analysis,Opt-in/opt-out for display of names; up-to-date contact data,M02
 Interview material,Challenge analysis,Download linked to naming the authors of primary data,M02; M05
-Interview material,Challenge analysis,Obligations must be compatible with career paths,M25
-Interview material,Challenge analysis,"Incentives to upload: money, obligation, familiar formats",M16; M22; M25
-Interview material,Challenge analysis,Clear process diagram / how-to for publication,M18
-Interview material,Challenge analysis,Tool linking relevant legal texts,M20
-Interview material,Challenge analysis,Quality checks for data and generated content,M29; M30
+Interview material,Challenge analysis,Obligations must be compatible with career paths,M23
+Interview material,Challenge analysis,"Incentives to upload: money, obligation, familiar formats",M13; M20; M23
+Interview material,Challenge analysis,Clear process diagram / how-to for publication,M15
+Interview material,Challenge analysis,Tool linking relevant legal texts,M17
+Interview material,Challenge analysis,Quality checks for data and generated content,M27; M28
 Interview material,Hoffart et al. (2026),Datasets as currency; DOI allocation; naming of authors,M01; M02
-Interview material,Hoffart et al. (2026),Funders value provision of artefacts in proposal evaluation,M25
-Interview material,Hoffart et al. (2026),Data preparation as fundable project task,M22
-Interview material,Hoffart et al. (2026),"Data stewards, self-education, short videos, train-the-trainer",M18; M19
-Interview material,Hoffart et al. (2026),Publishers should require data publication,M25
+Interview material,Hoffart et al. (2026),Funders value provision of artefacts in proposal evaluation,M23
+Interview material,Hoffart et al. (2026),Data preparation as fundable project task,M20
+Interview material,Hoffart et al. (2026),"Data stewards, self-education, short videos, train-the-trainer",M15; M16
+Interview material,Hoffart et al. (2026),Publishers should require data publication,M23
 Interview material,D1.1.4.1,Researcher Attribution System; DOI Assignment; Co-authorship License,M01; M02; M05
-Interview material,D1.1.4.1,Dataset Impact Visualization; Usage Probability Estimator,M03; M13
-Interview material,D1.1.4.1,User Feedback and Interaction Tool; Moderated Forum,M28
+Interview material,D1.1.4.1,Dataset Impact Visualization; Usage Probability Estimator,M03; M11
+Interview material,D1.1.4.1,User Feedback and Interaction Tool; Moderated Forum,M26
 Interview material,D1.1.4.1,Data Preparation Acknowledgment Badge; Quality Certification,M07
-Interview material,D1.1.4.1,Error Flagging and Commenting System; Quality Reviewer,M27; M29
-Interview material,D1.1.4.1,Automated data quality assessment with feedback to uploader,M30
-Interview material,D1.1.4.1,"Multi-format upload, conversion tools, script library, metadata generator",M15; M16
-Interview material,D1.1.4.1,Educational programmes; legal compliance tool; licensing guidance,M18; M20; M21
-Interview material,D1.1.4.1,Networking Section; Interactive Map; Science Communication Hub,M06; M11; M14
+Interview material,D1.1.4.1,Error Flagging and Commenting System; Quality Reviewer,M25; M27
+Interview material,D1.1.4.1,Automated data quality assessment with feedback to uploader,M28
+Interview material,D1.1.4.1,"Multi-format upload, conversion tools, script library, metadata generator",M13
+Interview material,D1.1.4.1,Educational programmes; legal compliance tool; licensing guidance,M15; M17; M18
+Interview material,D1.1.4.1,Networking Section; Interactive Map; Science Communication Hub,M06; M10; M12
 Interview material,M1.2 interview synthesis,Visibility (most frequent incentive category),M01; M03
-Interview material,M1.2 interview synthesis,Funding for FAIR; financial means,M22
-Interview material,M1.2 interview synthesis,Legal requirement; FAIR as funding prerequisite; university rules,M25
-Interview material,M1.2 interview synthesis,Public good / public interest; sustainability; enabling further research,M14; M24
-Interview material,M1.2 interview synthesis,Free availability,M36
-Interview material,M1.2 interview synthesis,Community feeling; exchange about data,M28
+Interview material,M1.2 interview synthesis,Funding for FAIR; financial means,M20
+Interview material,M1.2 interview synthesis,Legal requirement; FAIR as funding prerequisite; university rules,M23
+Interview material,M1.2 interview synthesis,Public good / public interest; sustainability; enabling further research,M12; M22
+Interview material,M1.2 interview synthesis,Free availability,M19
+Interview material,M1.2 interview synthesis,Community feeling; exchange about data,M26
 Interview material,M1.2 interview synthesis,Knowledge about relevance of the services,M03
 Interview material,M1.2 interview synthesis,Possibility of linking,M04
-Platforms and services,Zenodo,DOI for every upload; GitHub integration; any research output,M01; M15
+Platforms and services,Zenodo,DOI for every upload; GitHub integration; any research output,M01; M13
 Platforms and services,Figshare,DOIs; showcasing researcher contributions,M01; M06
-Platforms and services,Dryad,Curation for quality and re-usability; funder/journal compliance; ORCID,M02; M19; M25
-Platforms and services,Mendeley Data,Citation and collaboration support,M01; M11
-Platforms and services,Kaggle,Organisations publish real data problems for the community,M12; M13
-Platforms and services,Platform overview: categories,Monetary incentives (payment for data provision),M23
+Platforms and services,Dryad,Curation for quality and re-usability; funder/journal compliance; ORCID,M02; M16; M23
+Platforms and services,Mendeley Data,Citation and collaboration support,M01; M10
+Platforms and services,Kaggle,Organisations publish real data problems for the community,M11; M22
+Platforms and services,Platform overview: categories,Monetary incentives (payment for data provision),M21
 Platforms and services,Platform overview: categories,"Reputation-based incentives (recognition, points, badges, mentions)",M02; M07; M08; M09
-Platforms and services,Platform overview: categories,"Non-monetary/intrinsic (access to information, practice, public goods, exclusive services)",M12; M18; M24
+Platforms and services,Platform overview: categories,"Non-monetary/intrinsic (access to information, practice, public goods, exclusive services)",M15; M22
 Platforms and services,Platform overview: categories,"Gamification (scoreboards, badges, rewards)",M08
-Platforms and services,Platform overview: categories,Control and data protection (granular access control),M21
+Platforms and services,Platform overview: categories,Control and data protection (granular access control),M18
 Platforms and services,Platform scan (M1.2),Permanent DOIs; indexing in OpenAIRE and Google Dataset Search,M01
-Platforms and services,Platform scan (M1.2),"Access control: public, restricted, embargo",M21
-Platforms and services,Platform scan (M1.2),Drag-and-drop upload; licence selection from standard list,M15; M20
+Platforms and services,Platform scan (M1.2),"Access control: public, restricted, embargo",M18
+Platforms and services,Platform scan (M1.2),Drag-and-drop upload; licence selection from standard list,M13; M17
 Platforms and services,Platform scan (M1.2),ORCID connection,M02
 Platforms and services,Platform scan (M1.2),"Usage statistics (views, downloads, citations)",M03
 Platforms and services,Platform scan (M1.2),Integration with publishers and journals,M04; M05
-Platforms and services,Platform scan (M1.2),Peer review of datasets,M29
-Platforms and services,Service concepts: LDM,Five-star rating and comments; report faulty data/metadata/licences,M26; M27
+Platforms and services,Platform scan (M1.2),Peer review of datasets,M27
+Platforms and services,Service concepts: LDM,Five-star rating and comments; report faulty data/metadata/licences,M24; M25
 Platforms and services,Service concepts: LDM,"Badges 'top-used dataset', 'high-quality metadata'; DOI",M01; M07
-Platforms and services,Service concepts: OEP,GitHub-like community issues for scenario bundles,M27
+Platforms and services,Service concepts: OEP,GitHub-like community issues for scenario bundles,M25
 Platforms and services,Service concepts: OEP,'Studies using this dataset'; 'Featured dataset/scenario',M04; M09
-Platforms and services,Service concepts: Terminology Service,Term-usage statistics; feedback button (too vague/narrow/broad),M03; M31
+Platforms and services,Service concepts: Terminology Service,Term-usage statistics; feedback button (too vague/narrow/broad),M03; M29
 Platforms and services,Service concepts: Terminology Service,Badge 'ontology-aligned dataset',M07
-Platforms and services,Service concepts: ORKG,User feedback on entries; 'check/report relation',M27
+Platforms and services,Service concepts: ORKG,User feedback on entries; 'check/report relation',M25
 Platforms and services,Service concepts: ORKG,"Visible profile pages bundling publications, data, software",M06
-Platforms and services,Service concepts: Competence,Short surveys after tutorials; voting for topics; feedback button,M31; M32
-Platforms and services,Service concepts: Resources and Training Materials,"Certificates, skill badges, learning paths, competence level",M10
-Platforms and services,Service concepts: Anonymization,Rating after anonymisation; statistics of published datasets; report problem,M03; M27; M31
+Platforms and services,Service concepts: Competence,Short surveys after tutorials; voting for topics; feedback button,M29; M30
+Platforms and services,Service concepts: Resources and Training Materials,"Certificates, skill badges, learning paths, competence level",M08
+Platforms and services,Service concepts: Anonymization,Rating after anonymisation; statistics of published datasets; report problem,M03; M25; M29
 Platforms and services,Service concepts: Anonymization,Label 'privacy-ready dataset'; success stories,M07; M09
-Platforms and services,Service concepts: Simulation Hub,Satisfaction query after run; stability metrics; issue tracker,M27; M31; M35
+Platforms and services,Service concepts: Simulation Hub,Satisfaction query after run; stability metrics; issue tracker,M25; M29; M33
 Platforms and services,Service concepts: Simulation Hub,Featured workflow; 'number of runs / cited in X publications',M03; M09
-Platforms and services,Service concepts: Resources and Training Materials,"Rating (stars, helpful/not helpful); highlight of well-rated materials",M09; M26
-Platforms and services,"OEP (Uller, 2023)",Open peer review integrated in the service; versioned review history,M29; M33
+Platforms and services,Service concepts: Resources and Training Materials,"Rating (stars, helpful/not helpful); highlight of well-rated materials",M09; M24
+Platforms and services,"OEP (Uller, 2023)",Open peer review integrated in the service; versioned review history,M27; M31
 Platforms and services,"OEP (Uller, 2023)",Badge levels iron to platinum for metadata quality,M07
-Platforms and services,"OEP (Uller, 2023)",Redesigned upload wizard; database-conformity check; predicted badge,M15; M30
-Platforms and services,M1.2 working material,Service monitoring,M35
-Literature,Jöns and Bungard (2018),"Conditions of effective feedback (balance, timing, participation, directness); instruments",M26; M31; M32; M33
-Literature,Steur and Seiter (2021),"Feedback mechanism categories on digital platforms: ratings, reviews, reputation systems, feedback systems",M26; M27; M28
+Platforms and services,"OEP (Uller, 2023)",Redesigned upload wizard; database-conformity check; predicted badge,M13; M28
+Platforms and services,M1.2 working material,Service monitoring,M33
+Literature,Jöns and Bungard (2018),"Conditions of effective feedback (balance, timing, participation, directness); instruments",M24; M29; M30; M31
+Literature,Steur and Seiter (2021),"Feedback mechanism categories on digital platforms: ratings, reviews, reputation systems, feedback systems",M24; M25; M26
 Literature,Cheng and Vassileva (2006),Adaptive incentive mechanism balancing quantity and quality of contributions,M08
-Literature,Pagano and Maalej (2013),User feedback in app stores and its community effects,M26
-Literature,Seyff et al. (2014),"In-situ, user-driven feedback (AppEcho)",M31
+Literature,Pagano and Maalej (2013),User feedback in app stores and its community effects,M24
+Literature,Seyff et al. (2014),"In-situ, user-driven feedback (AppEcho)",M29
 Literature,Gallus (2017),Symbolic awards increase contributions (Wikipedia field experiment),M09
-Literature,Gneezy et al. (2011),When incentives backfire (crowding-out),M23
-Literature,Abeler and Nosenzo (2014); Krawczyk (2011),Mentioning payment raises participation,M23
-Literature,Brüggen et al. (2011); Callegaro et al. (2014),Reward seekers; direct payments most effective in panels,M23
+Literature,Gneezy et al. (2011),When incentives backfire (crowding-out),M21
+Literature,Abeler and Nosenzo (2014); Krawczyk (2011),Mentioning payment raises participation,M21
+Literature,Brüggen et al. (2011); Callegaro et al. (2014),Reward seekers; direct payments most effective in panels,M21
 Literature,Crowston and Prestopnik (2013); Tinati et al. (2017),Gamification as entry aid; classical motives sustain engagement,M08
-Literature,Curtis (2015),Community forum sustains engagement,M28
-Literature,Nov et al. (2014),"Collective, norm-oriented and reward motives; reputation linked to quality",M03; M24
-Literature,Rotman et al. (2012); Levontin et al. (2018),Motives change over time; questionnaire for motivation measurement,M34
-Literature,Uller (2023); Ross-Hellauer (2017),Open peer review traits; badge system; metadata quality,M07; M29; M30
-Literature,Speck et al. (2026); thesis topic on data gaps,Data gaps and re-use barriers; feedback on missing data,M13; M27
-Literature,NFDI4Energy proposal,Reward badges for uploading; feedback on datasets and models; monitoring and surveys,M07; M08; M27; M29; M34; M35
+Literature,Curtis (2015),Community forum sustains engagement,M26
+Literature,Nov et al. (2014),"Collective, norm-oriented and reward motives; reputation linked to quality",M03; M22
+Literature,Rotman et al. (2012); Levontin et al. (2018),Motives change over time; questionnaire for motivation measurement,M32
+Literature,Uller (2023); Ross-Hellauer (2017),Open peer review traits; badge system; metadata quality,M07; M27; M28
+Literature,Speck et al. (2026); thesis topic on data gaps,Data gaps and re-use barriers; feedback on missing data,M11; M25
+Literature,NFDI4Energy proposal,Reward badges for uploading; feedback on datasets and models; monitoring and surveys,M07; M08; M25; M27; M32; M33

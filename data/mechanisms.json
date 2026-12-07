@@ -1,13 +1,9 @@
 [
   {
     "id": "M01",
-    "title": "Citability and discoverability of research artefacts (persistent identifiers, indexing)",
-    "short_name": "Citability and discoverability of research artefacts",
+    "title": "Citability and discoverability of research artefacts",
     "function": "Incentive",
     "category": "R",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Reputation",
-    "feedback_form": "–",
     "target_behaviours": [
       "T1",
       "T3"
@@ -21,35 +17,37 @@
       "Access",
       "Re-Use"
     ],
-    "channel": "In-service UI (landing page), external (search engines, publishers)",
-    "description": "Every published artefact (dataset, model, scenario bundle, workflow) automatically receives a persistent identifier (e.g. DOI) and machine-readable metadata and is exposed to large discovery services. This makes the artefact citable and findable and converts an upload into a recognisable scholarly output.",
-    "theoretical_foundation": "Reputation and signalling: citations are the established currency of academic recognition; a citable object allows data work to enter this reward system. Effort/transaction-cost reduction for users (findability). Corresponds to the 'reputation-based' incentive family of the platform analysis.",
+    "description": "Published artefacts should be citable and findable: they should carry a persistent identifier and machine-readable metadata and be visible in common discovery services, so that an upload becomes a recognisable scholarly output.",
+    "theoretical_foundation": "Citations are the established currency of academic recognition; a citable object allows data work to enter this reward system (Fecher and Friesike, 2013). Articles with available data receive more citations (Piwowar and Vision, 2013; Colavizza et al., 2020).",
     "sources": {
-      "interviews": "EI16 (citation option for a dataset 'is already great for many people'); EI03 (choice of repository depends on obtaining a DOI so that work can be found again); EI08 (Zenodo used because a DOI is assigned); EI04 (reputation through data that others cite). D1.1.4.1, Need 8 ('DOI Assignment for Datasets'), Need 4 (findability, 8/15 interviews).",
+      "interviews": "EI16 (a citation option for a dataset 'is already great for many people'); EI03 (choice of repository depends on obtaining a DOI so that work can be found again); EI08 (Zenodo used because a DOI is assigned); EI04 (reputation through data that others cite). D1.1.4.1, Need 8 ('DOI Assignment for Datasets') and Need 4 (findability). Hoffart et al. (2026): datasets as a 'distinct currency' requiring DOI allocation.",
       "platforms": "Zenodo, Figshare (DOI for every upload); Dryad; Mendeley Data (citation support); platform scan (permanent DOIs, indexing in OpenAIRE and Google Dataset Search).",
-      "literature": "Fecher and Friesike (2013) – 'school of measurement'; DataCite Metadata Schema (DataCite Metadata Working Group, 2021); Hoffart et al. (2026): datasets as 'distinct currency' requiring DOI allocation. Citation advantage of articles with available data: Piwowar and Vision (2013); Colavizza et al. (2020) – correlational evidence."
+      "literature": "Fecher and Friesike (2013); DataCite Metadata Working Group (2021); Hoffart et al. (2026); Piwowar and Vision (2013); Colavizza et al. (2020)."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Consistently requested across interviews and standard practice on all analysed generic repositories. Behavioural evidence of a causal effect of identifiers on sharing is not contained in the material; the cited citation-advantage studies are correlational."
-    },
-    "feasibility": {
-      "effort": "Low",
-      "service_controllable": "Yes",
-      "notes": "Low effort if the service is connected to a DOI provider (DataCite) or to an existing repository. Prerequisites: metadata schema mapping (e.g. OEMetadata to DataCite), landing pages, versioning policy. Data protection: no personal data beyond creator metadata (consent for display of names)."
-    },
-    "application_nfdi4energy": "LDM and OEP (datasets, scenario bundles), Simulation-as-a-Service Hub (workflows), Competence service, Resources and Training Materials (learning materials).",
-    "risks": "Citation of identifiers is not guaranteed (users may cite the associated article instead); DOI minting for low-quality or draft content can dilute trust."
+    "application_nfdi4energy": "LDM and OEP (datasets, scenario bundles), Simulation-as-a-Service Hub (workflows), Resources and Training Materials (learning materials).",
+    "previous_ids": [
+      "M01"
+    ],
+    "references": [
+      {
+        "label": "Colavizza et al. (2020)",
+        "url": "https://doi.org/10.1371/journal.pone.0230416"
+      },
+      {
+        "label": "DataCite Metadata Working Group (2021)",
+        "url": "https://doi.org/10.14454/3w3z-sa82"
+      },
+      {
+        "label": "Piwowar and Vision (2013)",
+        "url": "https://doi.org/10.7717/peerj.175"
+      }
+    ]
   },
   {
     "id": "M02",
-    "title": "Researcher-level attribution (named contributors, ORCID linkage, contribution roles)",
-    "short_name": "Researcher-level attribution",
+    "title": "Researcher-level attribution",
     "function": "Incentive",
     "category": "R",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Reputation",
-    "feedback_form": "–",
     "target_behaviours": [
       "T1"
     ],
@@ -60,35 +58,33 @@
       "Storage",
       "Access"
     ],
-    "channel": "In-service UI (landing page), profile page, external (ORCID record)",
     "description": "Artefacts are attributed to the individual researchers who created or prepared them, not only to the project or institution. Contributors are linked via ORCID, and the type of contribution (e.g. data collection, curation, anonymisation) can be specified.",
-    "theoretical_foundation": "Reputation and recognition of individual effort; visibility of otherwise 'invisible' data work (EI09 compares good data work to a referee who is only noticed when something goes wrong). Contribution-role taxonomies such as CRediT (Brand et al. 2015) operationalise this.",
+    "theoretical_foundation": "Contribution-role taxonomies such as CRediT make individual contributions to research outputs visible (Brand et al., 2015).",
     "sources": {
-      "interviews": "EI09 (datasets name the project, not the person: 'it would be nice to leave your footprints'); EI01 (being mentioned for unpaid data preparation 'would be cool'); Hoffart et al. (2026): datasets should be named by authors, not by project. D1.1.4.1, Need 8 ('Researcher Attribution System', 3/15 interviews).",
-      "platforms": "Dryad and platform scan (ORCID integration contributes to visible assignment); Figshare (showcasing researcher contributions).",
-      "literature": "Uller (2023): open identities as a core property of open peer review (Ross-Hellauer 2017)."
-    },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Stated preference in three interviews and a recurring platform feature; no behavioural evidence on the effect of attribution on sharing is contained in the material."
-    },
-    "feasibility": {
-      "effort": "Low",
-      "service_controllable": "Yes",
-      "notes": "Low effort: ORCID login/linking and contributor fields in metadata (OEMetadata already contains a contributors section). Data protection: display of names requires opt-in/opt-out and updatable contact data (challenge noted in the interview analysis, EI09)."
+      "interviews": "EI09 (datasets name the project, not the person: 'it would be nice to leave your footprints'); EI01 (being mentioned for unpaid data preparation 'would be cool'). Hoffart et al. (2026): datasets should be named by authors, not by project. D1.1.4.1, Need 8 ('Researcher Attribution System').",
+      "platforms": "Dryad and platform scan (ORCID integration); Figshare (showcasing researcher contributions).",
+      "literature": "Brand et al. (2015); Ross-Hellauer (2017): open identities as a core property of open peer review."
     },
     "application_nfdi4energy": "LDM, OEP, ORKG (author disambiguation), Simulation-as-a-Service Hub (workflow authors).",
-    "risks": "Disputes over who is named; outdated contact details; pressure on early-career staff to be named for work they cannot maintain long-term (fixed-term contracts, EI12)."
+    "previous_ids": [
+      "M02"
+    ],
+    "references": [
+      {
+        "label": "Brand et al. (2015)",
+        "url": "https://doi.org/10.1087/20150211"
+      },
+      {
+        "label": "Ross-Hellauer (2017)",
+        "url": "https://doi.org/10.12688/f1000research.11369.2"
+      }
+    ]
   },
   {
     "id": "M03",
-    "title": "Usage and impact feedback for contributors (statistics, dashboards, notifications)",
-    "short_name": "Usage and impact feedback for contributors",
+    "title": "Usage and impact feedback for contributors",
     "function": "Hybrid",
     "category": "R",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Reputation",
-    "feedback_form": "Aggregated, delayed",
     "target_behaviours": [
       "T1",
       "T2"
@@ -102,35 +98,33 @@
       "Access",
       "Re-Use"
     ],
-    "channel": "Profile page, landing page, notification (e-mail/in-app)",
-    "description": "Contributors see how often their artefacts are viewed, downloaded, cited or re-used (e.g. 'number of runs', 'cited in X publications'), via dashboards, landing-page counters or periodic notifications. A public variant ('public monitoring') shows aggregated relevance of the services.",
-    "theoretical_foundation": "Performance feedback and goal-related information: knowing that work is used increases perceived meaningfulness and expected returns (cost–benefit evaluation of Pragmatists and Strategists). Reputation signalling when counts are public.",
+    "description": "Contributors should be able to see how their artefacts are used, e.g. how often they are viewed, downloaded, cited or re-used. Aggregated figures can also show the relevance of the services as a whole.",
+    "theoretical_foundation": "Reputation is positively related to the quality of contributions in online research communities (Nov et al., 2014).",
     "sources": {
       "interviews": "EI16 (a dataset 'used so often ... seems to be an important dataset'); EI05 (would share interview data if there were a chance it is ever accessed); EI02 (knowing that 30 municipal utilities would use it would make sharing more likely); EI01 (motivation if someone 'really does something with it'). D1.1.4.1, Need 8 ('Dataset Impact Visualization').",
-      "platforms": "Platform scan (usage statistics for views, downloads, citations); Figshare, Zenodo; M1.2 working material (service concepts): 'Number of runs / Cited in X publications' in provider profiles (Simulation-as-a-Service Hub); term-usage statistics (Terminology Service); statistics on datasets published after anonymisation (Anonymization service).",
-      "literature": "Fecher and Friesike (2013) – alternative metrics of reach; Nov et al. (2014) – reputation positively related to contribution quality. Feedback on usage is also the data basis of the service monitoring in Task 1.2.2 (NFDI4Energy proposal)."
+      "platforms": "Platform scan (usage statistics for views, downloads, citations); Figshare, Zenodo; NFDI4Energy service concepts: 'number of runs / cited in X publications' (Simulation-as-a-Service Hub), term-usage statistics (Terminology Service), statistics on datasets published after anonymisation (Anonymization service).",
+      "literature": "Nov et al. (2014); NFDI4Energy proposal (service monitoring in Task 1.2.2)."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Mentioned independently in four interviews and widely implemented; causal effect on sharing behaviour is not tested in the material."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort: requires event logging (views, downloads, API calls), citation tracking (e.g. via DataCite Event Data) and a contributor dashboard. Synergy with monitoring (D1.2.2.1). Data protection: aggregate counts only; no tracking of identifiable users without consent; cookie/analytics compliance."
-    },
-    "application_nfdi4energy": "All services; directly reusable for the monitoring KPIs of Task 1.2.2.",
-    "risks": "Low counts can demotivate (negative feedback for niche data); metric gaming (self-downloads); Matthew effect (popular items become more visible); misinterpretation of downloads as quality."
+    "application_nfdi4energy": "All services; the same figures feed the service monitoring of Task 1.2.2.",
+    "previous_ids": [
+      "M03"
+    ],
+    "references": [
+      {
+        "label": "NFDI4Energy proposal",
+        "url": "https://doi.org/10.5281/zenodo.6772013"
+      },
+      {
+        "label": "Nov et al. (2014)",
+        "url": "https://doi.org/10.1371/journal.pone.0090375"
+      }
+    ]
   },
   {
     "id": "M04",
-    "title": "Reuse showcase and publication linkage ('studies using this dataset')",
-    "short_name": "Reuse showcase and publication linkage",
+    "title": "Re-use showcase and publication linkage",
     "function": "Incentive",
     "category": "R",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Reputation",
-    "feedback_form": "–",
     "target_behaviours": [
       "T1",
       "T3"
@@ -144,35 +138,29 @@
       "Access",
       "Re-Use"
     ],
-    "channel": "Landing page, profile page, external (publishers)",
-    "description": "Artefact pages list publications, projects, theses or teaching materials that re-used the artefact, and published articles are bidirectionally linked to the underlying data, models and software.",
-    "theoretical_foundation": "Recognition through visible re-use; reduction of uncertainty about the benefit of sharing ('not working for the forest', EI01). For users, links increase trust and context.",
+    "description": "Artefacts should be linked to the publications and projects that re-used them, and articles should be linked to the underlying data, models and software, so that re-use becomes visible.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI01 (concrete prospect that someone uses the data, including use in teaching and student theses); EI16 (frequent use signals an important dataset); EI14 (which research questions have already been answered with a dataset).",
-      "platforms": "M1.2 working material (service concepts): showcase page 'Studies using this dataset' (OEP); ORKG linking of articles, data and software; platform scan: integration with publishers and journals (datasets directly linked to publications).",
-      "literature": "JOSS links articles to software repositories (Smith et al., 2018)."
-    },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Conceptually derived and supported by single interview statements; no evaluation in the material."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Partly",
-      "notes": "Medium effort: link harvesting (citations, ORKG relations) plus manual 'add re-use' option for users. Depends partly on publishers' metadata (hence 'partly' controllable)."
+      "interviews": "EI01 (concrete prospect that someone uses the data); EI16 (frequent use signals an important dataset); EI14 (which research questions have already been answered with a dataset).",
+      "platforms": "NFDI4Energy service concepts: 'Studies using this dataset' (OEP); ORKG linking of articles, data and software; platform scan: integration with publishers and journals.",
+      "literature": "Smith et al. (2018): JOSS links articles to software repositories."
     },
     "application_nfdi4energy": "OEP (scenario bundles, datasets), ORKG (contribution graph), LDM.",
-    "risks": "Incomplete links understate impact; manual reporting burden; selective display of prominent re-uses."
+    "previous_ids": [
+      "M04"
+    ],
+    "references": [
+      {
+        "label": "Smith et al. (2018)",
+        "url": "https://doi.org/10.7717/peerj-cs.147"
+      }
+    ]
   },
   {
     "id": "M05",
-    "title": "Formal academic credit for data work (data papers, acknowledgement, optional co-authorship agreements)",
-    "short_name": "Formal academic credit for data work",
+    "title": "Formal academic credit for data work",
     "function": "Incentive",
     "category": "R",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Reputation",
-    "feedback_form": "–",
     "target_behaviours": [
       "T1",
       "T2"
@@ -184,35 +172,29 @@
       "Storage",
       "Access"
     ],
-    "channel": "External (journals), landing page (citation/acknowledgement text)",
-    "description": "The services support conversion of data work into conventional academic credit: templates and pathways to data journals, ready-made citation and acknowledgement texts, and an optional, transparent agreement in which data providers can request involvement (e.g. co-authorship) when re-use closely builds on their research question.",
-    "theoretical_foundation": "Reputation within the existing academic reward system; fairness perceptions (recognition of effort). Interviewees differentiate between acknowledgement (always appropriate) and co-authorship (only if intellectual contribution).",
+    "description": "Data work should translate into conventional academic credit, for example through data papers or explicit acknowledgement. Where re-use closely builds on the provider's research question, providers and users should be able to agree transparently on further involvement such as co-authorship.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI06&07 (data journals such as Data in Brief: describe a dataset and be cited); EI01 (acknowledgement is appropriate, co-authorship only when re-use continues one's own research question; otherwise 'unfair'); EI08 (citation would be an incentive, 'but not the most relevant point'); EI04 (data release increases citations of the related paper). D1.1.4.1, Need 8 ('Co-authorship License').",
+      "interviews": "EI06&07 (data journals such as Data in Brief: describe a dataset and be cited); EI01 (acknowledgement is appropriate, co-authorship only when re-use continues one's own research question); EI08 (citation would be an incentive, 'but not the most relevant point'); EI04 (data release increases citations of the related paper). D1.1.4.1, Need 8 ('Co-authorship License').",
       "platforms": "Platform scan: integration with publishers and journals.",
-      "literature": "Gold (2020), ECSA principles – explicit acknowledgement up to co-authorship."
+      "literature": "Gold (2020): ECSA principles – explicit acknowledgement up to co-authorship."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Supported by several interviews and established data journals, but interviewees are divided on co-authorship and rank citations below ease of use."
-    },
-    "feasibility": {
-      "effort": "Low",
-      "service_controllable": "Partly",
-      "notes": "Low effort for templates and acknowledgement texts; co-authorship options require a clear, non-binding policy and legal review of licence wording. Partly dependent on journals."
-    },
-    "application_nfdi4energy": "LDM, OEP; Resources and Training Materials (guidance on data papers).",
-    "risks": "Co-authorship conditions may deter re-use and conflict with open licences; 'gift authorship'; disagreement about appropriate credit (EI01)."
+    "application_nfdi4energy": "Resources and Training Materials (guidance on data papers).",
+    "previous_ids": [
+      "M05"
+    ],
+    "references": [
+      {
+        "label": "Gold (2020)",
+        "url": "https://doi.org/10.17605/OSF.IO/XPR2N"
+      }
+    ]
   },
   {
     "id": "M06",
-    "title": "Contributor profile pages (portfolio of datasets, models, software and publications)",
-    "short_name": "Contributor profile pages",
+    "title": "Contributor profile pages",
     "function": "Incentive",
     "category": "R",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Reputation",
-    "feedback_form": "–",
     "target_behaviours": [
       "T1",
       "T5"
@@ -225,35 +207,24 @@
       "Access",
       "Re-Use"
     ],
-    "channel": "Profile page",
     "description": "Public profile pages bundle a researcher's (or group's) artefacts and their links, making research-data contributions visible as part of the scientific portfolio.",
-    "theoretical_foundation": "Reputation and self-presentation; profiles also serve as entry points for collaboration (see M11).",
+    "theoretical_foundation": "",
     "sources": {
       "interviews": "EI04 (reputation through data; people still contact the data owner); EI16 (visibility leads to new cooperation opportunities). D1.1.4.1, Need 6 ('Researcher Profiling and Directory').",
-      "platforms": "M1.2 working material (service concepts): visible profile pages bundling publications, datasets, software and their links (ORKG); Figshare (showcasing researcher contributions).",
+      "platforms": "NFDI4Energy service concepts: profile pages bundling publications, datasets and software (ORKG); Figshare (showcasing researcher contributions).",
       "literature": "–"
     },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Derived from M1.2 service concepts and indirect interview statements; no evidence on effects."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort (profile model, ORCID import). Profiles must be maintained, which interviewees perceive as additional effort (EI04 in challenge analysis). Data protection: consent for public profile, minimal personal data."
-    },
     "application_nfdi4energy": "Competence service.",
-    "risks": "Empty or outdated profiles; profile maintenance burden; only useful above a critical mass of users."
+    "previous_ids": [
+      "M06"
+    ],
+    "references": []
   },
   {
     "id": "M07",
     "title": "Quality badges and certification labels for artefacts",
-    "short_name": "Quality badges and certification labels for artefacts",
     "function": "Hybrid",
     "category": "G",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Virtual assets, Reputation",
-    "feedback_form": "Immediate (predicted), delayed (awarded)",
     "target_behaviours": [
       "T2",
       "T3"
@@ -267,77 +238,89 @@
       "Access",
       "Re-Use"
     ],
-    "channel": "Landing page, upload workflow, search results",
-    "description": "Artefacts receive graded or thematic labels that signal quality and compliance, e.g. metadata quality levels (iron, bronze, silver, gold, platinum on the OEP), 'high-quality metadata', 'ontology-aligned dataset', 'privacy-ready dataset', or FAIR/open-science seals.",
-    "theoretical_foundation": "Signalling and goal-setting: graded levels provide a concrete, attainable target for metadata completeness and make quality visible to users (reduced search costs). Symbolic reward for the contributor.",
+    "description": "Artefacts that meet defined quality criteria, for example complete metadata, alignment with ontologies or privacy compliance, should be marked with visible labels or graded quality levels. Labels signal quality to users and give providers a concrete target.",
+    "theoretical_foundation": "Introducing open-practice badges at a journal was followed by a marked increase in data sharing (Kidwell et al., 2016).",
     "sources": {
-      "interviews": "Indirect: EI10 (feeling that data is quality-checked increases trust); EI16 (quality management is 'the most important'). D1.1.4.1, Need 13 (quality certification badge 'Verified/Partially Verified/Unverified'), Need 8 ('Data Preparation Acknowledgment Badge').",
-      "platforms": "OEP: badge system for reviewed metadata (Uller 2023); M1.2 working material (service concepts): 'top-used dataset', 'high-quality metadata' (LDM), 'ontology-aligned dataset' (Terminology Service), 'privacy-ready dataset' (Anonymization service), FAIR science seal; overview of platforms (badges as reputation/gamification element).",
-      "literature": "Uller (2023): badge levels derived from a survey (n = 34) on the relevance of metadata fields; badge intended as quality indicator and motivation to fill more than mandatory fields. NFDI4Energy proposal, Task 1.2.3 (reward badges). Kidwell et al. (2016): introduction of open-practice badges at a journal was followed by a marked increase in data sharing."
-    },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Implemented prototypically on the OEP and grounded in a user survey on field relevance; effect on contributor behaviour not yet evaluated. External quasi-experimental evidence on open-science badges exists."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort: badge criteria per artefact type, automated pre-assessment (M30), review step (M29). OEP prototype can serve as reference implementation. No personal data involved."
+      "interviews": "Indirect: EI10 (feeling that data is quality-checked increases trust); EI16 (quality management is 'the most important'). D1.1.4.1, Need 13 (quality certification badge), Need 8 ('Data Preparation Acknowledgment Badge').",
+      "platforms": "OEP: badge levels for reviewed metadata (Uller, 2023); NFDI4Energy service concepts: 'top-used dataset', 'high-quality metadata' (LDM), 'ontology-aligned dataset' (Terminology Service), 'privacy-ready dataset' (Anonymization service).",
+      "literature": "Kidwell et al. (2016); Uller (2023); NFDI4Energy proposal, Task 1.2.3 (reward badges)."
     },
     "application_nfdi4energy": "OEP (existing badge levels), LDM, Terminology Service, Anonymization service, Simulation-as-a-Service Hub.",
-    "risks": "Badge inflation or inconsistent criteria across services; low-badge labels may stigmatise smaller contributors; a badge may be misread as scientific validity rather than metadata quality."
+    "previous_ids": [
+      "M07"
+    ],
+    "references": [
+      {
+        "label": "Kidwell et al. (2016)",
+        "url": "https://doi.org/10.1371/journal.pbio.1002456"
+      },
+      {
+        "label": "NFDI4Energy proposal",
+        "url": "https://doi.org/10.5281/zenodo.6772013"
+      }
+    ]
   },
   {
     "id": "M08",
-    "title": "Contributor achievements: badges, points, levels and leaderboards",
-    "short_name": "Contributor achievements: badges, points, levels and leaderboards",
+    "title": "Personal achievements and learning certificates",
     "function": "Incentive",
     "category": "G",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Virtual assets",
-    "feedback_form": "Immediate, comparative",
     "target_behaviours": [
       "T1",
       "T4",
-      "T5"
+      "T5",
+      "T6"
     ],
     "target_groups": [
       "R-P",
+      "R-U",
       "CIT"
     ],
     "lifecycle_phases": [
+      "Planning",
       "Storage",
       "Access"
     ],
-    "channel": "Profile page, in-service UI, notification",
-    "description": "Person-level gamification: contributors earn badges (e.g. 'first upload', 'ten reviews'), points or levels for desired actions such as uploading data, reviewing or answering questions; optional leaderboards compare contributors.",
-    "theoretical_foundation": "Gamification and symbolic rewards; goal setting through visible progress; social comparison. In citizen science, game elements mainly lower the entry barrier while long-term engagement is driven by 'classical' motives (contribution to science, interest, learning).",
+    "description": "Individual contributions and learning progress should be acknowledged visibly, e.g. through badges for contributions such as reviews or answers, or certificates for completed training modules that can be shown on a user profile.",
+    "theoretical_foundation": "Gamification effects are mostly positive but depend on the context and the users (Hamari et al., 2014); in citizen science, game elements mainly lower the entry barrier (Crowston and Prestopnik, 2013). Competence is a basic psychological need that supports intrinsic motivation (Ryan and Deci, 2000).",
     "sources": {
-      "interviews": "No explicit demand in the interviews; interviewees emphasise reputation that is meaningful within science (EI04, EI16).",
-      "platforms": "Examples: Kaggle progression system (tiers and medals for datasets, notebooks and competitions); Stack Overflow reputation points and badges; GitHub achievements.",
-      "literature": "NFDI4Energy proposal, Task 1.2.3 (gamified elements such as reward badges for uploading data). Crowston and Prestopnik (2013), Tinati et al. (2017): gamification as entry aid. Cheng and Vassileva (2006) : adaptive incentive mechanism to regulate quantity and quality of contributions. Hamari et al. (2014): effects of gamification are mostly positive but context-dependent."
+      "interviews": "No explicit demand for badges in the interviews; interviewees emphasise reputation that is meaningful within science (EI04, EI16). EI05 (a closed RDM course would be welcome); EI12 (time is the barrier to learning RDM).",
+      "platforms": "Kaggle progression system; Stack Overflow reputation and badges; GitHub achievements; NFDI4Energy service concepts: participation certificates, skill badges and learning paths (Competence service).",
+      "literature": "Hamari et al. (2014); Crowston and Prestopnik (2013); Cheng and Vassileva (2006); Ryan and Deci (2000); NFDI4Energy proposal, Task 1.2.3."
     },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Evidence from other settings (online communities, citizen science) is mixed and context-dependent; for professional researchers there is no support in the interviews."
-    },
-    "feasibility": {
-      "effort": "High",
-      "service_controllable": "Yes",
-      "notes": "High effort (event model, rules engine, integration with user profiles and user management, which also raises legal questions). Data protection: leaderboards display personal activity data – opt-in required."
-    },
-    "application_nfdi4energy": "Mainly for community-oriented features (reviews, Q&A, contributions to Resources and Training Materials) and for citizen-facing offerings; not recommended as primary incentive for data sharing by researchers.",
-    "risks": "Perceived as unprofessional or trivial by researchers; quantity-over-quality behaviour (rewarding uploads rather than reusable uploads); gaming; crowding-out of intrinsic motivation; exclusion of part-time contributors in leaderboards."
+    "application_nfdi4energy": "Competence service (user profiles, certificates).",
+    "previous_ids": [
+      "M08",
+      "M10"
+    ],
+    "references": [
+      {
+        "label": "Cheng and Vassileva (2006)",
+        "url": "https://doi.org/10.1007/s11257-006-9013-6"
+      },
+      {
+        "label": "Crowston and Prestopnik (2013)",
+        "url": "https://doi.org/10.1109/HICSS.2013.413"
+      },
+      {
+        "label": "Hamari et al. (2014)",
+        "url": "https://doi.org/10.1109/HICSS.2014.377"
+      },
+      {
+        "label": "NFDI4Energy proposal",
+        "url": "https://doi.org/10.5281/zenodo.6772013"
+      },
+      {
+        "label": "Ryan and Deci (2000)",
+        "url": "https://doi.org/10.1037/0003-066X.55.1.68"
+      }
+    ]
   },
   {
     "id": "M09",
     "title": "Symbolic recognition: awards, featured content and success stories",
-    "short_name": "Symbolic recognition",
     "function": "Incentive",
     "category": "G",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Reputation",
-    "feedback_form": "Delayed, comparative",
     "target_behaviours": [
       "T1",
       "T2",
@@ -352,75 +335,37 @@
       "Access",
       "Re-Use"
     ],
-    "channel": "Start page, newsletter, landing page, community events",
-    "description": "Public, non-monetary recognition of exemplary contributions: awards and explicit thanks, prominent highlighting of selected artefacts based on usage, ratings or editorial choice ('featured dataset/scenario/workflow', 'best-practice highlight'), and success stories of re-use.",
-    "theoretical_foundation": "Symbolic awards as recognition that conveys status without monetary value; low risk of crowding-out compared with payment. Success stories also show peers that sharing is common practice.",
+    "description": "Exemplary contributions should receive public, non-monetary recognition, for example awards, explicit thanks, prominent presentation of selected artefacts or success stories of re-use.",
+    "theoretical_foundation": "Symbolic awards increased contributions in a large-scale natural field experiment at Wikipedia (Gallus, 2017).",
     "sources": {
-      "interviews": "Indirect: EI09 (wish to 'leave footprints'); EI01 (wish that effort is appreciated). EI02 (self-promotion of institutions through well-known data offers such as Energy-Charts or Agorameter).",
-      "platforms": "M1.2 working material (service concepts): presentation of success stories (Anonymization service); visibility through data journalists (M1.2 working material). M1.2 working material (service concepts): 'Featured Dataset/Scenario' (OEP), 'Featured Workflow' (Simulation-as-a-Service Hub), 'Training Material Highlight' (Resources and Training Materials).",
-      "literature": "Gallus (2017): symbolic awards increased contributions in a large-scale natural field experiment on Wikipedia. Gold (2020): explicit acknowledgement as citizen-science principle. Rüfenacht et al. (2021): communication close to participants."
+      "interviews": "Indirect: EI09 (wish to 'leave footprints'); EI01 (wish that effort is appreciated); EI02 (institutions promote themselves through well-known data offers such as Energy-Charts or Agorameter).",
+      "platforms": "NFDI4Energy service concepts: success stories (Anonymization service), 'Featured Workflow' (Simulation-as-a-Service Hub), 'Training Material Highlight' (Resources and Training Materials).",
+      "literature": "Gallus (2017); Gold (2020); Rüfenacht et al. (2021)."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Field-experimental evidence (Gallus, 2017) exists for a volunteer knowledge community (Wikipedia), but not for researchers or research data services; transferability is plausible but untested."
-    },
-    "feasibility": {
-      "effort": "Low",
-      "service_controllable": "Yes",
-      "notes": "Low effort (award format within NFDI4Energy community events, website features). No technical prerequisites; consent for publication of names."
-    },
-    "application_nfdi4energy": "OEP, Simulation-as-a-Service Hub, Resources and Training Materials (featured content); community events and website (awards, success stories).",
-    "risks": "Awards concentrated on few visible actors; perceived as marketing if not credible; recurring organisational effort. Featuring by usage creates a Matthew effect and disadvantages niche disciplines; selection criteria must be transparent."
+    "application_nfdi4energy": "Simulation-as-a-Service Hub, Resources and Training Materials (featured content); community events and website (awards, success stories).",
+    "previous_ids": [
+      "M09"
+    ],
+    "references": [
+      {
+        "label": "Gallus (2017)",
+        "url": "https://doi.org/10.1287/mnsc.2016.2540"
+      },
+      {
+        "label": "Gold (2020)",
+        "url": "https://doi.org/10.17605/OSF.IO/XPR2N"
+      },
+      {
+        "label": "Rüfenacht et al. (2021)",
+        "url": "https://doi.org/10.1007/978-3-030-58278-4"
+      }
+    ]
   },
   {
     "id": "M10",
-    "title": "Learning certificates, skill badges and learning paths",
-    "short_name": "Learning certificates, skill badges and learning paths",
-    "function": "Incentive",
-    "category": "G",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Virtual assets, Reputation",
-    "feedback_form": "Immediate",
-    "target_behaviours": [
-      "T6"
-    ],
-    "target_groups": [
-      "R-P",
-      "R-U",
-      "CIT"
-    ],
-    "lifecycle_phases": [
-      "Planning"
-    ],
-    "channel": "Resources and Training Materials UI, profile page",
-    "description": "Completion of tutorials and modules is documented with certificates or skill badges; visible learning paths lead to a recognised level (e.g. 'NFDI4Energy Competence Level').",
-    "theoretical_foundation": "Self-efficacy and competence (self-determination theory); goal setting through structured learning paths; credentials as signal.",
-    "sources": {
-      "interviews": "EI05 (closed course on RDM would be welcome); EI12 (time is the barrier to learning RDM).",
-      "platforms": "M1.2 working material (service concepts) (Competence service): participation certificates, skill badges, learning paths.",
-      "literature": "Ryan and Deci (2000) on competence as basic psychological need."
-    },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Only conceptual support in the material."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort within Resources and Training Materials, where training courses are offered (tracking of completed modules, certificate generation). Data protection: learning records are personal data."
-    },
-    "application_nfdi4energy": "Resources and Training Materials (training courses).",
-    "risks": "Certificates without external recognition have little value; box-ticking learning."
-  },
-  {
-    "id": "M11",
-    "title": "Networking and collaboration matching (researcher directory, partner matching, research map)",
-    "short_name": "Networking and collaboration matching",
+    "title": "Networking and collaboration opportunities",
     "function": "Incentive",
     "category": "S",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Service",
-    "feedback_form": "–",
     "target_behaviours": [
       "T5",
       "T1"
@@ -434,76 +379,24 @@
       "Planning",
       "Re-Use"
     ],
-    "channel": "Profile page, in-service UI (directory, map)",
-    "description": "Shared artefacts and profiles become entry points for collaboration: searchable directory of researchers and projects, partner matching, interactive map of projects and data collection regions, and contact functions.",
-    "theoretical_foundation": "Reciprocity and expected returns: data sharing leads to contacts and cooperation (opportunity rather than competition thinking, EI16). Reputation: data from 'one's house' keeps the owner relevant (EI04).",
+    "description": "Sharing artefacts should make it easier to be found by and to get in contact with researchers and practitioners working on related topics, so that contributions lead to new collaborations. The services should therefore connect artefacts with the people and projects behind them and make it easy to find and contact them.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI16 (new research perspectives and cooperation possibilities via the platform); EI04 (people still want to interact with the data owner); EI03 (overview of who works on what, networking); EI01 (who has done research in a region). D1.1.4.1, Needs 3 and 6 (Interactive Geographical Map; Networking Section, 5/15). Challenge analysis: scepticism towards the platform as an interdisciplinary cooperation forum, profile maintenance, critical mass (EI04); too many networking offers distract (EI11).",
+      "interviews": "EI16 (new research perspectives and cooperation possibilities via the platform); EI04 (people still want to interact with the data owner); EI03 (overview of who works on what); EI01 (who has done research in a region). D1.1.4.1, Needs 3 and 6. Challenge analysis: scepticism towards online networking, profile maintenance, critical mass (EI04); too many networking offers distract (EI11).",
       "platforms": "ResearchGate, Google Scholar profiles.",
-      "literature": "Werth et al. (2022); Kerker et al. (2024) – requirements for an open digital platform for interdisciplinary energy research."
-    },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Demand is stated, but several interviewees doubt the value of online networking and its effect depends on critical mass."
-    },
-    "feasibility": {
-      "effort": "High",
-      "service_controllable": "Yes",
-      "notes": "High effort (profiles, matching, map, moderation); strongly dependent on user base. Data protection: profile data, contact functions, visibility settings."
+      "literature": "Kerker et al. (2024), D1.1.4.1."
     },
     "application_nfdi4energy": "Competence service.",
-    "risks": "Empty-service problem; spam; maintenance burden; competition concerns may increase rather than decrease."
+    "previous_ids": [
+      "M11"
+    ],
+    "references": []
   },
   {
-    "id": "M12",
-    "title": "Reciprocity and access-based incentives (contribute to benefit)",
-    "short_name": "Reciprocity and access-based incentives",
-    "function": "Incentive",
-    "category": "S",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Data, Service",
-    "feedback_form": "–",
-    "target_behaviours": [
-      "T1"
-    ],
-    "target_groups": [
-      "R-P",
-      "IND"
-    ],
-    "lifecycle_phases": [
-      "Storage",
-      "Access",
-      "Re-Use"
-    ],
-    "channel": "In-service UI, access rules",
-    "description": "Contributors receive additional benefits in return for sharing, e.g. access to further data, early access to new features, extended computing quotas or exclusive services; or communities agree on mutual sharing ('give to get').",
-    "theoretical_foundation": "Reciprocity norm; data or services as reward types. Interviewees describe benefits from others' data and mutual exchange among trusted partners.",
-    "sources": {
-      "interviews": "EI05 (benefits as researcher from existing datasets); EI06&07 (dynamics when others share); EI09 (partners 'feeding each other' progress faster); EI16 ('all scientists want data', but obligations to give back are not implemented).",
-      "platforms": "Overview of platforms: access to additional information or exclusive services as non-monetary incentive; Kaggle (organisations publish data problems for the community).",
-      "literature": "–"
-    },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Plausible but only indirectly supported; potential conflict with open-access principles."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort; must be designed without restricting open access to publicly funded data (e.g. benefits in convenience or capacity rather than access to content). Applicable to industry partners in TA3."
-    },
-    "application_nfdi4energy": "Simulation-as-a-Service Hub (compute quota), OEP API limits, industry data spaces (TA3).",
-    "risks": "Contradiction to FAIR/open principles; exclusion of non-contributing users (e.g. students, citizens); 'data-sharing cliques' (Hoffart et al., 2026) could be reinforced."
-  },
-  {
-    "id": "M13",
-    "title": "Demand visibility (data requests, expected use, testimonials of interested users)",
-    "short_name": "Demand visibility",
+    "id": "M11",
+    "title": "Demand visibility",
     "function": "Hybrid",
     "category": "S",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Reputation",
-    "feedback_form": "Prospective",
     "target_behaviours": [
       "T1"
     ],
@@ -517,35 +410,29 @@
       "Storage",
       "Access"
     ],
-    "channel": "Request board, landing page, notification",
-    "description": "Potential users can express a need for specific data (requests, 'I would use this' signals, testimonials). Providers see expected demand before investing in preparation.",
-    "theoretical_foundation": "Reduction of uncertainty in the cost–benefit calculation (Pragmatists, Strategists); intrinsic motivation is activated when concrete beneficiaries are visible.",
+    "description": "Potential users should be able to express a need for specific data or models, so that providers can see the expected demand before investing in preparation.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI02 (would share earlier if 30 municipal utilities were known to use it); EI05 (needs at least the chance that data will be accessed); EI01 (testimonials of 3–5 researchers to justify funding for preparation). Hoffart et al. (2026): sharing worthwhile for Strategists when impact is predictable. D1.1.4.1, Need 8 ('Usage Probability Estimator').",
+      "interviews": "EI02 (would share earlier if 30 municipal utilities were known to use it); EI05 (needs at least the chance that data will be accessed); EI01 (testimonials of 3–5 researchers to justify funding for preparation). Hoffart et al. (2026): sharing is worthwhile for Strategists when impact is predictable. D1.1.4.1, Need 8 ('Usage Probability Estimator').",
       "platforms": "Kaggle (organisations publish real data problems) as related pattern.",
-      "literature": "Speck et al. (2026): mapping of energy data gaps and reuse barriers (demand side, see M27)."
+      "literature": "Hoffart et al. (2026); Speck et al. (2026): mapping of energy data gaps and re-use barriers."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Consistent support across three interviews and the typology analysis (stated preferences); no behavioural evaluation."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort: request board with matching to existing artefacts; estimator is research-intensive. Data protection: requests may reveal research plans – allow anonymous or restricted requests."
-    },
-    "application_nfdi4energy": "LDM, OEP; linked to data-gap reporting (M27).",
-    "risks": "Unanswered requests frustrate users; estimator predictions may be inaccurate and discourage sharing of niche data."
+    "application_nfdi4energy": "LDM, OEP; linked to data-gap reporting (M25).",
+    "previous_ids": [
+      "M13"
+    ],
+    "references": [
+      {
+        "label": "Speck et al. (2026)",
+        "url": "https://doi.org/10.5281/zenodo.18231310"
+      }
+    ]
   },
   {
-    "id": "M14",
-    "title": "Reach to practice and policy (stakeholder access and science-communication support)",
-    "short_name": "Reach to practice and policy",
+    "id": "M12",
+    "title": "Reach to practice and policy",
     "function": "Incentive",
     "category": "S",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Reputation",
-    "feedback_form": "–",
     "target_behaviours": [
       "T1",
       "T5"
@@ -560,35 +447,24 @@
       "Access",
       "Re-Use"
     ],
-    "channel": "Science communication hub, stakeholder-facing views, policy briefs",
-    "description": "Shared results and data are made accessible and understandable to practitioners, industry and policy makers (stakeholder views, policy briefs, communication templates, scrolly stories), increasing the societal impact of the contribution.",
-    "theoretical_foundation": "Impact motivation and transformative research orientation (EI01: researchers who want to advance the energy transition are more willing to share); reputation beyond academia.",
+    "description": "Shared results and data should be accessible and understandable for practitioners, industry and policy makers, so that contributions have a visible societal impact beyond academia.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI03 (link to industry and politics as unique added value; practitioners struggle to access research results); EI01 (transformative orientation increases willingness to share). D1.1.4.1, Need 2 (Science Communication Hub, 4/15). Challenge analysis: added value for actors outside research must be visible (EI09).",
+      "interviews": "EI03 (link to industry and politics as unique added value; practitioners struggle to access research results); EI01 (transformative research orientation increases willingness to share). D1.1.4.1, Need 2 ('Science Communication Hub'). Challenge analysis: added value for actors outside research must be visible (EI09).",
       "platforms": "–",
       "literature": "Kerker et al. (2024), D1.1.4.1."
     },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Stated benefit in single interviews; effect on sharing behaviour not demonstrated."
-    },
-    "feasibility": {
-      "effort": "High",
-      "service_controllable": "Partly",
-      "notes": "High effort (content preparation, stakeholder-oriented interfaces); partly in the scope of TA3 (industry) and Measure 1.3."
-    },
-    "application_nfdi4energy": "LLM-supported scrolly stories; industry involvement.",
-    "risks": "Misinterpretation of research data by non-experts (EI11: primary data only for those who can interpret it); bias if only a few groups publish (challenge analysis, EI09)."
+    "application_nfdi4energy": "Interactive visualization tool; LLM-supported scrolly stories; industry involvement (TA3).",
+    "previous_ids": [
+      "M14"
+    ],
+    "references": []
   },
   {
-    "id": "M15",
-    "title": "Low-threshold contribution workflows (simple upload, automation, integrations)",
-    "short_name": "Low-threshold contribution workflows",
+    "id": "M13",
+    "title": "Low-threshold contribution",
     "function": "Incentive",
-    "category": "U",
-    "incentive_logic": "Cost-reducing",
-    "reward_type": "Service",
-    "feedback_form": "–",
+    "category": "E",
     "target_behaviours": [
       "T1",
       "T2"
@@ -597,81 +473,39 @@
       "R-P"
     ],
     "lifecycle_phases": [
-      "Storage",
-      "Access"
-    ],
-    "channel": "Upload workflow, API, integrations (e.g. Git repositories)",
-    "description": "Contribution requires minimal effort: drag-and-drop upload, support of many formats, automatic extraction of metadata from files, pre-filled fields (e.g. from login or existing metadata), step-by-step wizards, integration with existing tools (e.g. Git repositories) and reuse of already existing documentation. ",
-    "theoretical_foundation": "Transaction-cost reduction in a cost–benefit decision; 'willingness hurdle' is lowered when the effort is small (EI08: 'as long as the effort is low, it is unproblematic anyway').",
-    "sources": {
-      "interviews": "EI08 (ease of use is 'the most important'; Zenodo used because it is simple); EI16 (threshold to deposit data should be as low as possible); EI05 (would share if AI transcription makes it easy); EI09 (preparing data for others is a lot of work); EI03 (popularity and existing accounts drive repository choice). D1.1.4.1, Need 9 (7/15). Hoffart et al. (2026): user-friendly interfaces, standardised upload workflows.",
-      "platforms": "Zenodo (GitHub integration, any format); platform scan (drag-and-drop upload, licence selection from list); OEP upload wizard redesign (Uller 2023).",
-      "literature": "Uller (2023): automated upload wizard to avoid duplicate entries and errors."
-    },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Most consistently named enabler across interviews, requirement analysis and platform practice; no controlled evaluation, therefore not rated 'strong'."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort; partly implemented in existing services (OEP wizard concept). Prerequisites: format detection, metadata extraction, ORCID/single sign-on."
-    },
-    "application_nfdi4energy": "OEP upload wizard, LDM, Simulation-as-a-Service Hub; NFDI4Energy single sign-on.",
-    "risks": "Simplification can reduce metadata quality (trade-off with M07/M30); automation errors propagate."
-  },
-  {
-    "id": "M16",
-    "title": "Interoperability tooling (standards, templates, format converters, shared script libraries)",
-    "short_name": "Interoperability tooling",
-    "function": "Incentive",
-    "category": "U",
-    "incentive_logic": "Cost-reducing",
-    "reward_type": "Service",
-    "feedback_form": "–",
-    "target_behaviours": [
-      "T1",
-      "T3"
-    ],
-    "target_groups": [
-      "R-P",
-      "R-U"
-    ],
-    "lifecycle_phases": [
       "Production",
       "Analysis",
       "Storage",
       "Access"
     ],
-    "channel": "In-service tools, documentation",
-    "description": "Prescribed or recommended data formats and metadata standards, templates, automatic converters between common energy data formats (e.g. OEP, Spine, IAMC) and libraries of reusable processing scripts reduce the effort to prepare and to re-use data.",
-    "theoretical_foundation": "Effort reduction through standardisation; network effects (EI11: shared parameter files make models immediately usable by thousands of institutions).",
+    "description": "Contributing artefacts should require as little effort as possible. This is a cross-cutting principle rather than a single feature: it covers simple and guided contribution workflows, automatic reuse of information that already exists, support for common formats and standards, and integration with the tools researchers already use.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI16 (prescribed European format for geodata simplifies work); EI11 (common parameter files with NIST); EI08 (standard conversions between energy data formats would be 'pretty cool'); EI10 (scripts released with cleaned data). D1.1.4.1, Needs 7, 9, 10.",
-      "platforms": "OEP / OEMetadata (Uller 2023); Frictionless Data standards (Frictionless Data, 2022).",
-      "literature": "Uller (2023); Wiese et al. (2019) – frictionless data for electricity system modelling (Open Power System Data)."
+      "interviews": "EI08 (ease of use is 'the most important'; Zenodo used because it is simple); EI16 (threshold to deposit data should be as low as possible; prescribed formats simplify sharing); EI05 (would share if AI transcription makes it easy); EI09 (preparing data for others is a lot of work); EI03 (familiar repositories and existing accounts drive repository choice); EI11 (common parameter files make models usable by many institutions); EI08 (standard conversions between energy data formats). D1.1.4.1, Needs 7, 9 and 10. Hoffart et al. (2026): user-friendly interfaces, standardised upload workflows.",
+      "platforms": "Zenodo (GitHub integration, any format); platform scan (drag-and-drop upload, licence selection from a list); OEP upload wizard (Uller, 2023); OEMetadata; Frictionless Data standards.",
+      "literature": "Uller (2023); Hoffart et al. (2026); Wiese et al. (2019); Frictionless Data (2022)."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Consistent support across four interviews and requirement analysis; effect not evaluated."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort; overlaps with Terminology Service and metadata work in other Task Areas."
-    },
-    "application_nfdi4energy": "Terminology Service, OEP, LDM.",
-    "risks": "Standard proliferation; conversions may lose information; maintenance effort."
+    "application_nfdi4energy": "All services that receive contributions: OEP (upload wizard, OEMetadata), LDM (metadata entry and harvesting), Simulation-as-a-Service Hub (workflow upload), Terminology Service (term suggestions, mapping to standards), ORKG (adding contributions), Anonymization service (preparation of personal data), Resources and Training Materials (submission of materials), Competence service (profile and project entries); cross-cutting: NFDI4Energy single sign-on and shared metadata standards.",
+    "previous_ids": [
+      "M15",
+      "M16"
+    ],
+    "references": [
+      {
+        "label": "Frictionless Data (2022)",
+        "url": "https://specs.frictionlessdata.io/"
+      },
+      {
+        "label": "Wiese et al. (2019)",
+        "url": "https://doi.org/10.1016/j.apenergy.2018.11.097"
+      }
+    ]
   },
   {
-    "id": "M17",
-    "title": "Re-use potential documentation (context information, processing scripts, open research questions)",
-    "short_name": "Re-use potential documentation",
+    "id": "M14",
+    "title": "Ease of re-use",
     "function": "Incentive",
-    "category": "U",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Data",
-    "feedback_form": "–",
+    "category": "E",
     "target_behaviours": [
       "T3",
       "T1"
@@ -685,35 +519,24 @@
       "Access",
       "Re-Use"
     ],
-    "channel": "Landing page, metadata",
-    "description": "Artefacts are accompanied by structured context (aim of the project, collection method, assumptions), processing scripts and a statement of which questions have been answered and which further questions the data could support.",
-    "theoretical_foundation": "For users: lower search and interpretation costs; for providers: higher probability of re-use and thus of recognition (M03, M04).",
+    "description": "Artefacts should be easy to understand and re-use. This requires context information (e.g. aim, collection method, assumptions), processing scripts where available, and hints on what has already been done with the artefact and what it could still be used for.",
+    "theoretical_foundation": "",
     "sources": {
       "interviews": "EI14 (what has been done and what could still be done with a dataset); EI10 (scripts, e.g. Jupyter notebooks, show how data were processed); EI08 (assumptions behind processed data must be known); EI01 (context information for qualitative data).",
       "platforms": "M1.2 interview synthesis ('information on further application areas', 'additional processing scripts / metadata' from the data-user perspective).",
-      "literature": "Kerker et al. (2024), D1.1.4.1 Need 7 (metadata standard with context information)."
-    },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Stated need of data users; incentive effect for providers is indirect and untested."
-    },
-    "feasibility": {
-      "effort": "Low",
-      "service_controllable": "Yes",
-      "notes": "Low effort as optional metadata fields and attachments; higher effort if curated."
+      "literature": "Kerker et al. (2024), D1.1.4.1, Need 7."
     },
     "application_nfdi4energy": "LDM, OEP, ORKG (research contributions linked to data).",
-    "risks": "Additional documentation burden for providers (contradicts M15 if mandatory)."
+    "previous_ids": [
+      "M17"
+    ],
+    "references": []
   },
   {
-    "id": "M18",
-    "title": "RDM guidance, templates and training (incl. guidance before data collection)",
-    "short_name": "RDM guidance, templates and training",
+    "id": "M15",
+    "title": "RDM guidance, templates and training",
     "function": "Incentive",
-    "category": "K",
-    "incentive_logic": "Cost-reducing",
-    "reward_type": "Service",
-    "feedback_form": "–",
+    "category": "CB",
     "target_behaviours": [
       "T6",
       "T1"
@@ -727,35 +550,24 @@
       "Production",
       "Analysis"
     ],
-    "channel": "Competence service and Resources and Training Materials, short videos, courses",
-    "description": "Low-threshold learning offers (short videos, how-tos, examples from energy system analysis), templates (e.g. data management plans, consent forms) and guidelines that help researchers to plan re-usability already at the start of data collection; longer courses and train-the-trainer formats for data stewards.",
-    "theoretical_foundation": "Self-efficacy: lack of knowledge is a key barrier for Idealists and Pragmatists; competence increases the perceived feasibility of sharing.",
+    "description": "Researchers should find low-threshold guidance, templates and training that help them to plan re-usability already at the start of data collection, from short how-tos to longer courses for data stewards.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI05 (course on RDM; would share if GDPR and anonymisation were known); EI14 (guideline before data collection to ensure long-term usability); EI10 (how-to example for a DMP in energy system analysis); EI12 (no time to learn RDM, fixed-term contracts). D1.1.4.1, Need 11 (7/15). Hoffart et al. (2026): self-education options, short videos, train-the-trainer, RDM in curricula. Challenge analysis: doubts about guidelines and voluntary training participation (EI02).",
-      "platforms": "OEP tutorials (Uller 2023); M1.2 working material (service concepts) (Competence, Resources and Training Materials).",
+      "interviews": "EI05 (course on RDM; would share if GDPR and anonymisation rules were known); EI14 (guideline before data collection to ensure long-term usability); EI10 (example DMP for energy system analysis); EI12 (no time to learn RDM, fixed-term contracts). D1.1.4.1, Need 11. Hoffart et al. (2026): self-education, short videos, train-the-trainer. Challenge analysis: doubts about guidelines and voluntary training (EI02).",
+      "platforms": "OEP tutorials (Uller, 2023); NFDI4Energy service concepts (Competence service, Resources and Training Materials).",
       "literature": "Kerker et al. (2024); Hoffart et al. (2026)."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Consistent support across interviews and requirement analysis; effect of training on sharing not evaluated in the material."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort; core content of the Competence service and Resources and Training Materials (Measure 1.3)."
-    },
-    "application_nfdi4energy": "Competence, Resources and Training Materials.",
-    "risks": "Low uptake of voluntary training (EI02); outdated content; information overload."
+    "application_nfdi4energy": "Resources and Training Materials, Competence service.",
+    "previous_ids": [
+      "M18"
+    ],
+    "references": []
   },
   {
-    "id": "M19",
-    "title": "Personal expert support (data stewards, help desk, curation service)",
-    "short_name": "Personal expert support",
+    "id": "M16",
+    "title": "Personal expert support",
     "function": "Incentive",
-    "category": "K",
-    "incentive_logic": "Cost-reducing",
-    "reward_type": "Service",
-    "feedback_form": "–",
+    "category": "CB",
     "target_behaviours": [
       "T1",
       "T2"
@@ -769,35 +581,24 @@
       "Storage",
       "Access"
     ],
-    "channel": "Help desk, consultation, curation service",
-    "description": "Named contact persons support researchers in anonymisation, metadata creation, licensing and upload, or take over parts of the work as a curation service ('manpower with knowledge').",
-    "theoretical_foundation": "Effort reduction and trust; addresses limited time rather than limited knowledge.",
+    "description": "Researchers should have access to named contact persons who support them in preparing and publishing artefacts (e.g. anonymisation, metadata, licensing) or take over parts of this work.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI12 (a contact person and support to set it up; 'manpower with knowledge' rather than learning everything oneself); EI02 (contact person for legal questions, data protection, international projects). Hoffart et al. (2026): data stewards as personnel entry points.",
-      "platforms": "Dryad (curation for quality and reusability); M1.2 working material (support for anonymisation, metadata, licensing).",
+      "interviews": "EI12 (a contact person and 'manpower with knowledge' rather than learning everything oneself); EI02 (contact person for legal and data protection questions). Hoffart et al. (2026): data stewards as personnel entry points.",
+      "platforms": "Dryad (curation for quality and re-usability).",
       "literature": "Hoffart et al. (2026)."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Consistent support in interviews and typology (Idealists, Pragmatists, Resisters need high support); not evaluated."
-    },
-    "feasibility": {
-      "effort": "High",
-      "service_controllable": "Yes",
-      "notes": "High effort (personnel); scalable only with prioritisation or in combination with funding (M22)."
-    },
-    "application_nfdi4energy": "Anonymization service, Competence; cooperation with local data stewards at institutions.",
-    "risks": "Capacity bottleneck; dependency on project-funded staff."
+    "application_nfdi4energy": "Anonymization service, Competence service; cooperation with local data stewards at institutions.",
+    "previous_ids": [
+      "M19"
+    ],
+    "references": []
   },
   {
-    "id": "M20",
-    "title": "Legal guidance and compliance tooling (GDPR, consent, licensing, secondary data)",
-    "short_name": "Legal guidance and compliance tooling",
+    "id": "M17",
+    "title": "Legal guidance",
     "function": "Incentive",
-    "category": "K",
-    "incentive_logic": "Cost-reducing",
-    "reward_type": "Service",
-    "feedback_form": "Immediate (checklist)",
+    "category": "CB",
     "target_behaviours": [
       "T1"
     ],
@@ -809,35 +610,24 @@
       "Storage",
       "Access"
     ],
-    "channel": "Interactive checklist, legal knowledge hub, templates",
-    "description": "Interactive checklists and knowledge resources guide researchers through legal aspects of sharing (informed consent for later re-use, anonymisation, data retention, rights to publish derived or combined secondary data), complemented by licence choice guidance and templates for usage terms.",
-    "theoretical_foundation": "Reduction of legal uncertainty, a key barrier for Pragmatists and Strategists; risk avoidance ('rather not give out data', EI06&07).",
+    "description": "Researchers should get clear guidance on the legal aspects of sharing, such as consent for later re-use, anonymisation, licensing and rights to publish derived or combined data.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI05 (would upload if data protection rules were known); EI01 (sharing impossible without prior consent); EI06&07 (unclear rights for combined secondary data; legal certainty needed). D1.1.4.1, Need 12 (6/15). Challenge analysis: tool linking relevant legal texts (EI15).",
-      "platforms": "Platform scan (licence selection from list of standard licences).",
+      "interviews": "EI05 (would upload if data protection rules were known); EI01 (sharing impossible without prior consent); EI06&07 (unclear rights for combined secondary data; legal certainty needed). D1.1.4.1, Need 12. Challenge analysis: tool linking relevant legal texts (EI15).",
+      "platforms": "Platform scan (licence selection from a list of standard licences).",
       "literature": "Kerker et al. (2024), D1.1.4.1 ('Legal Compliance Tool', 'Licensing and Data Usage Guidance')."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Supported across several interviews and requirement analysis; not evaluated."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort; legal review required; liability disclaimers."
-    },
-    "application_nfdi4energy": "Anonymization service, Competence, upload workflows of LDM/OEP.",
-    "risks": "Guidance mistaken for legal advice; jurisdiction differences in international projects."
+    "application_nfdi4energy": "Anonymization service, Competence service, Resources and Training Materials.",
+    "previous_ids": [
+      "M20"
+    ],
+    "references": []
   },
   {
-    "id": "M21",
-    "title": "Granular access control, embargo and licence choice",
-    "short_name": "Granular access control, embargo and licence choice",
+    "id": "M18",
+    "title": "Access control, embargo and licence choice",
     "function": "Incentive",
-    "category": "P",
-    "incentive_logic": "Cost-reducing",
-    "reward_type": "None",
-    "feedback_form": "–",
+    "category": "CT",
     "target_behaviours": [
       "T1"
     ],
@@ -849,35 +639,57 @@
       "Storage",
       "Access"
     ],
-    "channel": "Upload workflow, access settings",
-    "description": "Providers can choose between public, restricted and embargoed publication, select licences (including non-commercial options where legally possible), publish aggregated versions while keeping granular data restricted, and grant access to qualified users.",
-    "theoretical_foundation": "Autonomy and control reduce perceived risks (misuse, misinterpretation, commercial exploitation, loss of priority).",
+    "description": "Providers should be able to decide who may access their artefacts, when and under which licence, for example by choosing restricted or embargoed publication or by publishing aggregated instead of granular data.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI11 (primary data only accessible to colleagues who can interpret it); EI06&07 (aggregated rather than granular data; licence preventing commercial exploitation would make publication less critical); EI01 (fear of identification in qualitative data, see D1.1.4.1 Need 12).",
-      "platforms": "Platform scan (access control: public, restricted or embargo); overview of platforms (control and data protection incentives: granular control of data access).",
+      "interviews": "EI11 (primary data only accessible to colleagues who can interpret it); EI06&07 (aggregated rather than granular data; a licence preventing commercial exploitation would make publication less critical); EI01 (fear of identification in qualitative data, see D1.1.4.1 Need 12).",
+      "platforms": "Platform scan (access control: public, restricted or embargo); platform overview (control and data protection: granular control of data access).",
       "literature": "–"
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Supported by two interviews and established platform practice; addresses specific concerns rather than general motivation."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort (access management, request workflows); synergy with data spaces in TA3. Data protection: supports GDPR-compliant sharing of sensitive data."
-    },
     "application_nfdi4energy": "LDM, OEP, Anonymization service; industry data (TA3).",
-    "risks": "Restrictive settings reduce re-use and visibility (tension with M01/M03); non-commercial licences limit legitimate re-use and complicate combination of datasets."
+    "previous_ids": [
+      "M21"
+    ],
+    "references": []
   },
   {
-    "id": "M22",
-    "title": "Funding of data preparation (RDM as funded task, curation grants, staff support)",
-    "short_name": "Funding of data preparation",
+    "id": "M19",
+    "title": "Cost-free and sustainable hosting",
+    "function": "Incentive",
+    "category": "CT",
+    "target_behaviours": [
+      "T1"
+    ],
+    "target_groups": [
+      "R-P"
+    ],
+    "lifecycle_phases": [
+      "Storage",
+      "Access"
+    ],
+    "description": "Providers should be able to rely on depositing and accessing artefacts being free of charge and on their long-term availability beyond the project lifetime.",
+    "theoretical_foundation": "",
+    "sources": {
+      "interviews": "EI03 (storage should be long-term, free of charge and findable; a repository was not used because it was only free for a limited time). Challenge analysis: who maintains the platform long-term (EI04); maintenance of interfaces requires permanent resources (EI16).",
+      "platforms": "Generic repositories such as Zenodo offer free deposit.",
+      "literature": "NFDI4Energy proposal (sustainable growth beyond the project lifetime, Measure 1.2)."
+    },
+    "application_nfdi4energy": "Cross-cutting (NFDI4Energy sustainability strategy).",
+    "previous_ids": [
+      "M36"
+    ],
+    "references": [
+      {
+        "label": "NFDI4Energy proposal",
+        "url": "https://doi.org/10.5281/zenodo.6772013"
+      }
+    ]
+  },
+  {
+    "id": "M20",
+    "title": "Funding of data preparation",
     "function": "Incentive",
     "category": "M",
-    "incentive_logic": "Cost-reducing",
-    "reward_type": "Money",
-    "feedback_form": "–",
     "target_behaviours": [
       "T1",
       "T2"
@@ -888,35 +700,24 @@
     "lifecycle_phases": [
       "Planning"
     ],
-    "channel": "External (funders), NFDI4Energy calls",
-    "description": "Time for preparing data for re-use is financed explicitly: work packages and person months for RDM in project proposals, small follow-up grants to prepare valuable datasets (e.g. a half position for three months or student assistants), or funding of curation by the infrastructure.",
-    "theoretical_foundation": "Compensation of effort; in the research economy, tasks without person months are perceived as overhead and are not carried out ('everything that is not fundable is not done', EI12).",
+    "description": "The time needed to prepare data for re-use should be financed explicitly, for example as a task with person months in project proposals or through small follow-up grants for valuable datasets.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI12 (no person hours for data management in any project); EI01 (follow-up funding for data preparation, student assistant); EI10 (would only maintain a data platform within a funded project; service work is not funded by research funding logic); EI16 (plan time and resources); EI06&07 (preparation costs priced into the proposal when publication is mandatory). M1.2 working material: funding for FAIR mentioned three times; 'funding for data sharing as central incentive'.",
+      "interviews": "EI12 (no person hours for data management in any project; 'everything that is not fundable is not done'); EI01 (follow-up funding for data preparation, student assistant); EI10 (would only maintain a data platform within a funded project); EI16 (plan time and resources); EI06&07 (preparation costs priced into the proposal when publication is mandatory).",
       "platforms": "–",
-      "literature": "Hoffart et al. (2026): data preparation towards FAIR as fundable part of projects."
+      "literature": "Hoffart et al. (2026): data preparation towards FAIR as a fundable part of projects."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Most frequently named financial incentive and partly observed behaviour (EI06&07: costs included when required); no controlled evidence."
-    },
-    "feasibility": {
-      "effort": "High",
-      "service_controllable": "Partly",
-      "notes": "High effort and partly outside service control; NFDI4Energy can provide cost-estimation templates, proposal text modules and possibly small calls."
-    },
-    "application_nfdi4energy": "Cross-cutting; templates via Competence service, Resources and Training Materials.",
-    "risks": "Windfall effects; administrative burden of small grants; dependency on funding cycles."
+    "application_nfdi4energy": "Cross-cutting; guidance via Competence service and Resources and Training Materials.",
+    "previous_ids": [
+      "M22"
+    ],
+    "references": []
   },
   {
-    "id": "M23",
-    "title": "Direct monetary compensation (payment, vouchers, lotteries)",
-    "short_name": "Direct monetary compensation",
+    "id": "M21",
+    "title": "Direct monetary compensation",
     "function": "Incentive",
     "category": "M",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Money",
-    "feedback_form": "–",
     "target_behaviours": [
       "T1",
       "T4"
@@ -931,35 +732,41 @@
       "Storage",
       "Access"
     ],
-    "channel": "External payment, participation management",
-    "description": "Monetary rewards for providing data or participating (e.g. payments to citizens for survey or experiment participation, lotteries for feedback surveys, compensation for industry data).",
-    "theoretical_foundation": "Extrinsic reward; effective for participation, but may crowd out intrinsic and pro-social motivation and attract 'reward seekers'.",
+    "description": "Providing data or participating, e.g. in surveys or studies, can be compensated with money or vouchers. This mainly concerns citizens and possibly industry partners rather than researchers.",
+    "theoretical_foundation": "Mentioning payment strongly increases participation (Abeler and Nosenzo, 2014); direct payments are the most effective incentive in online panels (Callegaro et al., 2014), but some participants are mainly 'reward seekers' (Brüggen et al., 2011) and monetary incentives can crowd out intrinsic motivation (Gneezy et al., 2011).",
     "sources": {
-      "interviews": "No researcher interviewee asked for direct payment; challenge analysis raises payments to industry for data sharing as an open question (EI09).",
-      "platforms": "Overview of platforms (financial payment for provision of data); Kaggle prize competitions.",
-      "literature": "Abeler and Nosenzo (2014), Krawczyk (2011): mentioning payment strongly increases participation; Callegaro et al. (2014): direct payments most effective in online panels; Brüggen et al. (2011): about a quarter of panel members are 'reward seekers'; Gneezy et al. (2011): conditions under which incentives backfire (crowding-out)."
+      "interviews": "No researcher interviewee asked for direct payment; the challenge analysis raises payments to industry for data sharing as an open question (EI09).",
+      "platforms": "Platform overview (payment for the provision of data); Kaggle prize competitions.",
+      "literature": "Abeler and Nosenzo (2014); Krawczyk (2011); Callegaro et al. (2014); Brüggen et al. (2011); Gneezy et al. (2011)."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Experimental evidence shows that payment increases the participation of citizens and laboratory participants; for researchers' data sharing there is no evidence and no demand in the material."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort (budget, payment administration, tax rules). Data protection: payment data processing."
-    },
-    "application_nfdi4energy": "Citizen-facing surveys and studies, feedback surveys (M34), possibly industry data provision (TA3).",
-    "risks": "Crowding-out of intrinsic motivation; selection of reward-focused participants; budget dependence; perceived commercialisation of open science."
+    "application_nfdi4energy": "Citizen-facing surveys and studies, feedback surveys (M32), possibly industry data provision (TA3).",
+    "previous_ids": [
+      "M23"
+    ],
+    "references": [
+      {
+        "label": "Abeler and Nosenzo (2014)",
+        "url": "https://doi.org/10.1007/s10683-014-9397-9"
+      },
+      {
+        "label": "Brüggen et al. (2011)",
+        "url": "https://doi.org/10.2501/IJMR-53-3-369-390"
+      },
+      {
+        "label": "Callegaro et al. (2014)",
+        "url": "https://doi.org/10.1002/9781118763520"
+      },
+      {
+        "label": "Gneezy et al. (2011)",
+        "url": "https://doi.org/10.1257/jep.25.4.191"
+      }
+    ]
   },
   {
-    "id": "M24",
-    "title": "Normative framing and mission communication (public money – public good, integrity, energy transition)",
-    "short_name": "Normative framing and mission communication",
+    "id": "M22",
+    "title": "Normative framing and mission communication",
     "function": "Incentive",
     "category": "N",
-    "incentive_logic": "Normative",
-    "reward_type": "None",
-    "feedback_form": "–",
     "target_behaviours": [
       "T1"
     ],
@@ -971,35 +778,29 @@
       "Storage",
       "Access"
     ],
-    "channel": "Onboarding texts, website, events, persuasive arguments for sceptics",
-    "description": "Consistent communication of the normative reasons for sharing: publicly funded results should be publicly available, sharing avoids duplicate work, strengthens scientific integrity and contributes to the energy transition; argument sets for sceptical researchers.",
-    "theoretical_foundation": "Collective and normative motives (Klandermans model in Nov et al. 2014); intrinsic/altruistic incentives (project category 'normative and ethical incentives').",
+    "description": "The services should communicate the normative reasons for sharing consistently: publicly funded results should be publicly available, sharing avoids duplicate work, strengthens scientific integrity and contributes to the energy transition.",
+    "theoretical_foundation": "Collective and norm-oriented motives drive participation in online research communities (Nov et al., 2014).",
     "sources": {
-      "interviews": "EI04 (convinced by the argument that research was publicly funded and by reputation arguments); EI09 (publicly funded – why withhold?); EI06&07 (data from tax-funded projects should be public); EI16 (sustainability means documentation and accessibility); EI01 (sharing because it is terrible if everyone has to do it themselves). Challenge analysis: convincing narrative and arguments for sceptics needed (EI04, EI16).",
+      "interviews": "EI04 (convinced by the argument that research was publicly funded); EI09 (publicly funded – why withhold?); EI06&07 (data from tax-funded projects should be public; if others share, a rethinking takes place); EI16 (sustainability means documentation and accessibility); EI01 (it is terrible if everyone has to do it themselves). Challenge analysis: convincing narrative needed for sceptics (EI04, EI16).",
       "platforms": "–",
-      "literature": "Nov et al. (2014); Fecher and Friesike (2013) – democratic and public schools of open science; M1.2 working material ('science as commons', 'research integrity', 'innovation acceleration')."
-    },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Normative arguments are widely shared by Enthusiasts and Idealists who already share; typology suggests little effect on Strategists and Resisters, who need external incentives (Hoffart et al., 2026)."
-    },
-    "feasibility": {
-      "effort": "Low",
-      "service_controllable": "Yes",
-      "notes": "Low effort."
+      "literature": "Nov et al. (2014); Fecher and Friesike (2013)."
     },
     "application_nfdi4energy": "Cross-service communication and onboarding.",
-    "risks": "Moralising tone can trigger reactance; mainly reaches the already convinced."
+    "previous_ids": [
+      "M24"
+    ],
+    "references": [
+      {
+        "label": "Nov et al. (2014)",
+        "url": "https://doi.org/10.1371/journal.pone.0090375"
+      }
+    ]
   },
   {
-    "id": "M25",
-    "title": "Institutional framework: mandates and recognition of open research outputs (funders, institutions, journals, career evaluation)",
-    "short_name": "Institutional framework: mandates and recognition of open research outputs",
+    "id": "M23",
+    "title": "Institutional mandates and recognition of open research outputs",
     "function": "Incentive",
     "category": "N",
-    "incentive_logic": "Obligation / benefit-increasing",
-    "reward_type": "Reputation, none",
-    "feedback_form": "–",
     "target_behaviours": [
       "T1",
       "T3"
@@ -1012,35 +813,24 @@
       "Storage",
       "Access"
     ],
-    "channel": "External (funders, universities, journals); compliance documentation in the services",
-    "description": "Funders, institutions, journals or law require sharing, and shared datasets, models and software are recognised as research outputs in appointment procedures, performance evaluation and proposal assessment. This is not a mechanism that NFDI4Energy services can create themselves; they support it by (a) seeking status as recommended repository, (b) offering compliance support (DMP integration, funder-ready reports) and (c) providing verifiable evidence of contributions through the visibility mechanisms M01–M03.",
-    "theoretical_foundation": "Extrinsic regulation and compliance change the 'rules of the game' and can create critical mass quickly; career recognition aligns the academic reward system with sharing and addresses the 'research economics' barrier (competition for scarce resources according to performance criteria, EI04).",
+    "description": "Funders, institutions and journals should require sharing and should recognise shared datasets, models and software as research outputs, e.g. in proposal assessment and career evaluation. The services cannot create this themselves but can support it, for example by documenting contributions and helping with compliance.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI04 (DFG requirements as tipping point – 'now everyone must'; university prescribes its repository for a collaborative research centre, creating critical mass and a reference case); EI16 (DFG as steering vehicle; Geological Data Act requires return of data); EI09 (every EU project must feed in); EI03 (EU-recommended repositories; keeping funders happy); EI06&07 (obligation in a federal funding call to publish on a mobility data platform; should be mandatory); EI14 (expected by funders and publications). EI04 (research economics; data withheld as competitive asset); EI12 (fixed-term contracts reduce the return on learning RDM). Challenge analysis: obligations must be compatible with career paths (EI03).",
+      "interviews": "EI04 (DFG requirements as tipping point – 'now everyone must'; university prescribes its repository for a collaborative research centre); EI16 (DFG as steering vehicle; Geological Data Act); EI09 (every EU project must feed in); EI03 (EU-recommended repositories); EI06&07 (obligation in a federal funding call); EI14 (expected by funders and journals). Challenge analysis: obligations must be compatible with career paths (EI03).",
       "platforms": "Dryad (compliance with funder and journal requirements).",
-      "literature": "Hoffart et al. (2026): publishers should require data publication; obligations as macro-level solution. Hoffart et al. (2026): funders could value the provision of research artefacts in proposal evaluation. M1.2 working material: FAIR science in appointment criteria. Reform initiatives such as DORA and CoARA advocate broader recognition of research outputs."
+      "literature": "Hoffart et al. (2026): publishers should require data publication; funders could value research artefacts in proposal evaluation."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Repeatedly described in interviews, including observed behaviour change under project-level obligations; career recognition is only conceptually supported. Outside service control and with a risk of minimal compliance."
-    },
-    "feasibility": {
-      "effort": "High",
-      "service_controllable": "No",
-      "notes": "Not service-controllable. NFDI4Energy can pursue recognition as recommended repository, provide exportable contribution records (from M01–M03) and engage in policy dialogue (NFDI, DFG, universities)."
-    },
-    "application_nfdi4energy": "Cross-cutting; policy dialogue (DFG, BMWE energy research programme , universities).",
-    "risks": "Minimal compliance ('dump and run') with low re-usability; resistance (Resisters); obligations without resources (EI09: plans are written but not followed). Metric-driven career evaluation may reward quantity over quality; institutional change is slow."
+    "application_nfdi4energy": "Cross-cutting; policy dialogue (DFG, BMWE energy research programme, universities).",
+    "previous_ids": [
+      "M25"
+    ],
+    "references": []
   },
   {
-    "id": "M26",
-    "title": "Ratings and short reviews of artefacts and resources",
-    "short_name": "Ratings and short reviews of artefacts and resources",
+    "id": "M24",
+    "title": "Ratings and short reviews",
     "function": "Feedback",
     "category": "FQ",
-    "incentive_logic": "–",
-    "reward_type": "–",
-    "feedback_form": "Immediate, aggregated, comparative",
     "target_behaviours": [
       "T4",
       "T3"
@@ -1052,35 +842,41 @@
     "lifecycle_phases": [
       "Re-Use"
     ],
-    "channel": "In-service UI (rating widget)",
-    "description": "Users rate datasets, tutorials or best-practice materials (e.g. five-star scale, 'helpful/not helpful') and leave short comments; aggregated ratings are displayed and can feed rankings or highlights (M09).",
-    "theoretical_foundation": "Quantitative feedback instruments; reputation systems on digital platforms; low effort for the feedback giver.",
+    "description": "Users should be able to rate artefacts and resources and leave short comments; aggregated ratings are visible to providers and other users.",
+    "theoretical_foundation": "Ratings, reviews and reputation systems are the most common feedback mechanisms on digital platforms (Steur and Seiter, 2021); online ratings are subject to self-selection biases (Hu et al., 2009).",
     "sources": {
       "interviews": "Indirect: EI08 (never receives feedback on Zenodo datasets).",
-      "platforms": "M1.2 working material (service concepts): five-star rating and short comments (LDM), ratings 'helpful/not helpful' (Resources and Training Materials).",
-      "literature": "Steur and Seiter (2021), Journal of Business Economics: ratings, online reviews and reputation systems as categories of feedback mechanisms on 102 German platforms; Pagano and Maalej (2013) : user feedback in app stores; Jöns and Bungard (2018): quantitative feedback instruments. Hu et al. (2009): self-selection biases in online ratings."
+      "platforms": "NFDI4Energy service concepts: five-star rating and short comments (LDM), 'helpful/not helpful' (Resources and Training Materials).",
+      "literature": "Steur and Seiter (2021); Pagano and Maalej (2013); Jöns and Bungard (2018); Hu et al. (2009)."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Widely used and studied on commercial platforms; transfer to research data (small user numbers, expert content) is uncertain."
-    },
-    "feasibility": {
-      "effort": "Low",
-      "service_controllable": "Yes",
-      "notes": "Low effort technically; requires moderation and login to prevent abuse."
-    },
-    "application_nfdi4energy": "LDM, Resources and Training Materials, Competence.",
-    "risks": "Few ratings (low statistical value); biased ratings; negative public ratings may deter providers (fear of lack of appreciation, EI01) – consider private feedback to providers."
+    "application_nfdi4energy": "LDM, Resources and Training Materials, Competence service.",
+    "previous_ids": [
+      "M26"
+    ],
+    "references": [
+      {
+        "label": "Hu et al. (2009)",
+        "url": "https://doi.org/10.1145/1562764.1562800"
+      },
+      {
+        "label": "Jöns and Bungard (2018)",
+        "url": "https://doi.org/10.1007/978-3-658-20759-5"
+      },
+      {
+        "label": "Pagano and Maalej (2013)",
+        "url": "https://doi.org/10.1109/RE.2013.6636712"
+      },
+      {
+        "label": "Steur and Seiter (2021)",
+        "url": "https://doi.org/10.1007/s11573-020-01009-6"
+      }
+    ]
   },
   {
-    "id": "M27",
-    "title": "Issue and data-gap reporting (errors, inconsistencies and missing data)",
-    "short_name": "Issue and data-gap reporting",
+    "id": "M25",
+    "title": "Issue and data-gap reporting",
     "function": "Feedback",
     "category": "FQ",
-    "incentive_logic": "–",
-    "reward_type": "–",
-    "feedback_form": "Immediate, aggregated",
     "target_behaviours": [
       "T4",
       "T2",
@@ -1095,35 +891,33 @@
       "Planning",
       "Re-Use"
     ],
-    "channel": "In-service UI ('report a problem'), issue tracker",
-    "description": "Users report problems with existing artefacts (errors or inconsistencies in data, metadata, licences, ontology relations or tools) and gaps (data that are missing, incomplete, too coarse or hard to find) via a structured form or issue tracker, linked to the affected dataset or workflow. Providers or curators respond; resolved issues remain documented, and gap reports are aggregated into a visible overview of data gaps that informs providers and service development (see M13).",
-    "theoretical_foundation": "Collaborative quality assurance; trust through visible responsiveness (see M33). Turning individual frustration about missing data into structured knowledge creates demand signals for providers.",
+    "description": "Users should be able to report errors and inconsistencies in artefacts as well as missing data. Reports should reach the providers, and responses and resolved issues should remain visible.",
+    "theoretical_foundation": "",
     "sources": {
-      "interviews": "EI10 (an admin responding to hints about inconsistencies would give 'the feeling that it is quality-checked'); EI16 (quality management, sorting out measurement errors). D1.1.4.1, Need 13 ('Error Flagging and Commenting System'). EI14 (which questions a dataset could still answer); EI08 (difficulty finding primary sources); D1.1.4.1, Need 4.",
-      "platforms": "M1.2 working material (service concepts): report faulty datasets/metadata/licences (LDM), GitHub-like community issues for scenario bundles (OEP), 'check/report relation' (ORKG), 'report problem' (Anonymization), issue tracker (Simulation-as-a-Service Hub); GitHub issues as used for the OEP review process (Uller 2023). Concept for LDM: 'Making data gaps visible' (thesis topic, M1.2).",
-      "literature": "Uller (2023) (issue-based review on GitHub); Smith et al. (2018) (JOSS review in GitHub issues). Speck et al. (2026): mapping energy data gaps and re-use barriers."
+      "interviews": "EI10 (an admin responding to hints about inconsistencies gives 'the feeling that it is quality-checked'); EI16 (quality management); EI14 (which questions a dataset could still answer); EI08 (difficulty finding primary sources). D1.1.4.1, Need 13 ('Error Flagging and Commenting System') and Need 4.",
+      "platforms": "NFDI4Energy service concepts: reporting faulty data, metadata or licences (LDM), community issues (OEP), 'check/report relation' (ORKG), 'report problem' (Anonymization service), issue tracker (Simulation-as-a-Service Hub).",
+      "literature": "Uller (2023); Smith et al. (2018); Speck et al. (2026)."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Issue reporting is established practice in open-source and data communities and supported by interviews; the data-gap variant is currently being designed and evaluated in a thesis (no evidence yet)."
-    },
-    "feasibility": {
-      "effort": "Low",
-      "service_controllable": "Yes",
-      "notes": "Low effort for issue forms or tracker integration; medium effort for gap taxonomy, aggregation and linking. Requires defined responsibilities for triage."
-    },
-    "application_nfdi4energy": "All services; data-gap reporting in LDM, OEP, Terminology Service (classification of gaps), Data Gap Finder.",
-    "risks": "Unanswered reports undermine trust; workload for providers; public error flags may embarrass contributors. Gap reports without follow-up; duplicate reports; sensitive research plans revealed."
+    "application_nfdi4energy": "All services; data-gap reporting in LDM, OEP, Terminology Service and the Data Gap Finder.",
+    "previous_ids": [
+      "M27"
+    ],
+    "references": [
+      {
+        "label": "Smith et al. (2018)",
+        "url": "https://doi.org/10.7717/peerj-cs.147"
+      },
+      {
+        "label": "Speck et al. (2026)",
+        "url": "https://doi.org/10.5281/zenodo.18231310"
+      }
+    ]
   },
   {
-    "id": "M28",
-    "title": "Discussion threads and Q&A on artefacts (interaction between users and providers)",
-    "short_name": "Discussion threads and Q&A on artefacts",
+    "id": "M26",
+    "title": "Discussion and Q&A on artefacts",
     "function": "Hybrid",
     "category": "FQ",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Reputation",
-    "feedback_form": "Delayed",
     "target_behaviours": [
       "T4",
       "T5",
@@ -1136,35 +930,29 @@
     "lifecycle_phases": [
       "Re-Use"
     ],
-    "channel": "Community space attached to artefacts, moderated forum",
-    "description": "Each artefact has a discussion space where users ask questions, discuss interpretations and validate data together with providers; a moderated forum supports topic-level exchange.",
-    "theoretical_foundation": "Community belonging and interaction as motivator ('not uploading into a vacuum'); joint validation to avoid duplicate work and improve data quality.",
+    "description": "Artefacts that are frequently re-used or raise questions should have a place where users and providers can discuss them, ask questions and validate data together.",
+    "theoretical_foundation": "Forum contact sustained engagement in an online citizen-science game (Curtis, 2015).",
     "sources": {
-      "interviews": "EI08 (uploads to Zenodo go into a 'vacuum'; interaction and a community behind the platform would make uploading worthwhile; joint validation and mutual referencing). D1.1.4.1, Need 8 ('User Feedback and Interaction Tool'), Need 6 ('Moderated Forum'). Challenge analysis: many follow-up questions can be time-consuming (EI11).",
+      "interviews": "EI08 (uploads to Zenodo go into a 'vacuum'; interaction and a community behind the platform would make uploading worthwhile). D1.1.4.1, Need 8 ('User Feedback and Interaction Tool'), Need 6 ('Moderated Forum'). Challenge analysis: many follow-up questions can be time-consuming (EI11).",
       "platforms": "M1.2 interview synthesis ('community feeling', 'possibility to exchange about data').",
-      "literature": "Curtis (2015): forum contact sustained engagement in Foldit."
+      "literature": "Curtis (2015)."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Clear interview statement plus citizen-science evidence on community effects; requires critical mass."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort (comment system, notifications, moderation)."
-    },
-    "application_nfdi4energy": "LDM, OEP, Resources and Training Materials, Competence.",
-    "risks": "Empty threads; moderation burden; time demands on providers (EI11)."
+    "application_nfdi4energy": "LDM, OEP, Resources and Training Materials, Competence service.",
+    "previous_ids": [
+      "M28"
+    ],
+    "references": [
+      {
+        "label": "Curtis (2015)",
+        "url": "https://doi.org/10.1177/1075547015609322"
+      }
+    ]
   },
   {
-    "id": "M29",
-    "title": "Open peer review of data and metadata",
-    "short_name": "Open peer review of data and metadata",
+    "id": "M27",
+    "title": "Open peer review of artefacts",
     "function": "Hybrid",
     "category": "FQ",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Virtual assets, Reputation",
-    "feedback_form": "Delayed",
     "target_behaviours": [
       "T2"
     ],
@@ -1176,35 +964,29 @@
       "Storage",
       "Access"
     ],
-    "channel": "Review workflow in the service",
-    "description": "Structured, transparent review of datasets and metadata: reviewers check each field, comment or suggest values; contributors accept, reject or discuss; the review history is stored and published; completion leads to a badge (M07). Re-review is possible later.",
-    "theoretical_foundation": "Quality assurance with open identities, open reports and open participation (core properties of open peer review); feedback directly linked to improvement; recognition of reviewers.",
+    "description": "Artefacts should be open to transparent review by peers, with the review and its outcome documented and visible, so that quality is assured and the work of reviewers is recognised.",
+    "theoretical_foundation": "Open peer review is characterised by open identities, open reports and open participation; missing incentives for reviewers are a key challenge (Ross-Hellauer, 2017).",
     "sources": {
       "interviews": "EI10, EI16 (quality checks increase trust). D1.1.4.1, Need 13 ('Quality Reviewer').",
-      "platforms": "OEP: review via GitHub issues replaced by an integrated open peer review with field-level comments and badges (Uller 2023); platform scan: peer review of datasets.",
-      "literature": "Uller (2023); Ross-Hellauer (2017): seven traits of open peer review and missing incentives for reviewers."
-    },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Feasibility shown with a prototype and one test dataset (Uller 2023); effects on quality and contribution not evaluated."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort; OEP data model and schema available as reference. Requires reviewer capacity and a code of conduct."
+      "platforms": "OEP: integrated open peer review (Uller, 2023); platform scan: peer review of datasets.",
+      "literature": "Ross-Hellauer (2017); Uller (2023)."
     },
     "application_nfdi4energy": "OEP (reference), LDM, Simulation-as-a-Service Hub (workflows).",
-    "risks": "Reviewer shortage and delays; perceived as gatekeeping; unfriendly comments (requirement for motivating, non-hurtful reviews in Uller 2023)."
+    "previous_ids": [
+      "M29"
+    ],
+    "references": [
+      {
+        "label": "Ross-Hellauer (2017)",
+        "url": "https://doi.org/10.12688/f1000research.11369.2"
+      }
+    ]
   },
   {
-    "id": "M30",
-    "title": "Automated quality checks with instant feedback during contribution",
-    "short_name": "Automated quality checks with instant feedback during contribution",
+    "id": "M28",
+    "title": "Automated quality checks during contribution",
     "function": "Hybrid",
     "category": "FQ",
-    "incentive_logic": "Cost-reducing",
-    "reward_type": "Virtual assets",
-    "feedback_form": "Immediate",
     "target_behaviours": [
       "T2"
     ],
@@ -1215,35 +997,33 @@
       "Storage",
       "Access"
     ],
-    "channel": "Upload workflow",
-    "description": "During upload, automated checks assess metadata completeness, format and database conformity and consistency; the contributor immediately sees missing fields, suggested fixes and the predicted quality badge.",
-    "theoretical_foundation": "Immediate, specific feedback supports goal attainment; predicted badge as goal (goal-setting). Effort reduction by catching errors early.",
+    "description": "Contributors should receive immediate feedback on the completeness and consistency of their artefacts while contributing, so that problems can be fixed early.",
+    "theoretical_foundation": "Feedback is most effective when it directs attention to the task (Kluger and DeNisi, 1996) and is given in a timely manner (Jöns and Bungard, 2018).",
     "sources": {
       "interviews": "Indirect: EI16 (quality management); EI10 (errors in unreported data).",
-      "platforms": "OEP: optional database-conformity check and display of the expected badge after upload (Uller 2023).",
-      "literature": "Uller (2023); Kerker et al. (2024), Need 13 ('Data Quality Assessment and Certification'); Jöns and Bungard (2018): feedback should be timely; Bruns et al. (2019): quality dimensions of metadata.  Kluger and DeNisi (1996): feedback effectiveness depends on whether it directs attention to the task."
+      "platforms": "OEP: database-conformity check and display of the expected badge after upload (Uller, 2023).",
+      "literature": "Kluger and DeNisi (1996); Jöns and Bungard (2018); Uller (2023); Kerker et al. (2024), Need 13."
     },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Concept and prototype; no evaluation in the material."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort (validation rules per artefact type; reuse of OEMetadata validation)."
-    },
-    "application_nfdi4energy": "OEP, LDM upload workflows.",
-    "risks": "False positives frustrate; checks only measure completeness, not correctness."
+    "application_nfdi4energy": "OEP, LDM.",
+    "previous_ids": [
+      "M30"
+    ],
+    "references": [
+      {
+        "label": "Jöns and Bungard (2018)",
+        "url": "https://doi.org/10.1007/978-3-658-20759-5"
+      },
+      {
+        "label": "Kluger and DeNisi (1996)",
+        "url": "https://doi.org/10.1037/0033-2909.119.2.254"
+      }
+    ]
   },
   {
-    "id": "M31",
-    "title": "In-service feedback: micro-surveys after task completion and persistent feedback buttons",
-    "short_name": "In-service feedback",
+    "id": "M29",
+    "title": "In-service feedback",
     "function": "Feedback",
     "category": "FV",
-    "incentive_logic": "–",
-    "reward_type": "–",
-    "feedback_form": "Immediate",
     "target_behaviours": [
       "T4"
     ],
@@ -1255,35 +1035,37 @@
     "lifecycle_phases": [
       "Re-Use"
     ],
-    "channel": "In-service UI (pop-up after download, tutorial, simulation run, anonymisation)",
-    "description": "Two triggers of the same in-service feedback channel: (a) system-initiated very short questions (one to three items) directly after a completed interaction, e.g. after a tutorial, a simulation run or an anonymisation; (b) user-initiated feedback via a permanently available button next to each resource, with predefined categories that make feedback actionable (e.g. for ontology terms: 'too vague', 'too narrow', 'too broad').",
-    "theoretical_foundation": "Feedback captured in context and close in time to the experience increases validity and response; low effort for users.",
+    "description": "Users should be able to give feedback on a service directly where they use it, either prompted by short questions after completing a task or on their own initiative.",
+    "theoretical_foundation": "Feedback captured in situ, close in time to the experience, is more valid and requires little effort (Seyff et al., 2014).",
     "sources": {
       "interviews": "–",
-      "platforms": "M1.2 working material (service concepts): short surveys after tutorials (Competence), after anonymisation (Anonymization), after simulation runs (Simulation-as-a-Service Hub). M1.2 working material (service concepts): feedback button below each resource (Competence); feedback button for terms (Terminology Service).",
-      "literature": "Seyff et al. (2014) : in-situ feedback approach (AppEcho); Jöns and Bungard (2018): timeliness of feedback; Schaefer et al. (2021): experience-sampling-oriented evaluation."
+      "platforms": "NFDI4Energy service concepts: short surveys after tutorials (Competence service), after anonymisation (Anonymization service) and after simulation runs (Simulation-as-a-Service Hub); feedback buttons (Competence service, Terminology Service).",
+      "literature": "Seyff et al. (2014); Jöns and Bungard (2018); Schaefer et al. (2021)."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Established method with empirical design studies; specific effect in research data services untested."
-    },
-    "feasibility": {
-      "effort": "Low",
-      "service_controllable": "Yes",
-      "notes": "Low effort (survey widget, event triggers). Data protection: anonymous by default."
-    },
-    "application_nfdi4energy": "Competence, Anonymization, Simulation-as-a-Service Hub, Terminology Service, Resources and Training Materials, LDM (after download).",
-    "risks": "Survey fatigue and interruption of workflows (system-initiated); unstructured volume and expectation of a response (user-initiated, see M33)."
+    "application_nfdi4energy": "Competence service, Anonymization service, Simulation-as-a-Service Hub, Terminology Service, Resources and Training Materials, LDM.",
+    "previous_ids": [
+      "M31"
+    ],
+    "references": [
+      {
+        "label": "Jöns and Bungard (2018)",
+        "url": "https://doi.org/10.1007/978-3-658-20759-5"
+      },
+      {
+        "label": "Schaefer et al. (2021)",
+        "url": "https://doi.org/10.1007/978-3-030-58278-4"
+      },
+      {
+        "label": "Seyff et al. (2014)",
+        "url": "https://doi.org/10.1145/2593902.2593927"
+      }
+    ]
   },
   {
-    "id": "M32",
-    "title": "Community voting and idea boards (participatory roadmap)",
-    "short_name": "Community voting and idea boards",
+    "id": "M30",
+    "title": "Community voting and idea boards",
     "function": "Hybrid",
     "category": "FV",
-    "incentive_logic": "Benefit-increasing",
-    "reward_type": "Service",
-    "feedback_form": "Aggregated",
     "target_behaviours": [
       "T4",
       "T5"
@@ -1296,125 +1078,119 @@
     "lifecycle_phases": [
       "Planning"
     ],
-    "channel": "Idea board, voting widget, community events",
-    "description": "Users propose and vote on new topics, formats, features or datasets; results inform the development roadmap and are communicated back.",
-    "theoretical_foundation": "Voice and participation (procedural fairness); involvement of those concerned increases acceptance of feedback procedures; e-participation logic.",
+    "description": "Users should be able to propose and vote on new topics, features or datasets; the results should inform the development of the services and be communicated back.",
+    "theoretical_foundation": "Involving those concerned in the design of feedback procedures increases their acceptance (Jöns and Bungard, 2018).",
     "sources": {
       "interviews": "–",
-      "platforms": "M1.2 working material (service concepts): voting for new topics and formats (Competence); e-participation platforms named in the proposal (adhocracy+, Bürger schaffen Wissen) .",
-      "literature": "NFDI4Energy proposal, Task 1.2.1 (e-participation and citizen-science platforms as reference); Jöns and Bungard (2018): participation in the design of feedback procedures."
+      "platforms": "NFDI4Energy service concepts: voting for new topics and formats (Competence service); e-participation platforms named in the proposal (adhocracy+, Bürger schaffen Wissen).",
+      "literature": "Jöns and Bungard (2018); NFDI4Energy proposal, Task 1.2.1."
     },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Conceptual support; no evaluation in the material."
+    "application_nfdi4energy": "Competence service, Resources and Training Materials, NFDI4Energy service roadmap.",
+    "previous_ids": [
+      "M32"
+    ],
+    "references": [
+      {
+        "label": "Jöns and Bungard (2018)",
+        "url": "https://doi.org/10.1007/978-3-658-20759-5"
+      },
+      {
+        "label": "NFDI4Energy proposal",
+        "url": "https://doi.org/10.5281/zenodo.6772013"
+      }
+    ]
+  },
+  {
+    "id": "M31",
+    "title": "Feedback response and status transparency",
+    "function": "Feedback",
+    "category": "FV",
+    "target_behaviours": [
+      "T4"
+    ],
+    "target_groups": [
+      "R-U",
+      "R-P",
+      "CIT"
+    ],
+    "lifecycle_phases": [
+      "Planning",
+      "Production",
+      "Analysis",
+      "Storage",
+      "Access",
+      "Re-Use"
+    ],
+    "description": "Feedback should receive a visible response: feedback givers should learn what happened to their input, and changes made because of community feedback should be made public.",
+    "theoretical_foundation": "The effectiveness of feedback depends on timeliness, directness and transparent goals (Jöns and Bungard, 2018).",
+    "sources": {
+      "interviews": "EI10 (visible responses by an admin create the feeling of quality control). Challenge analysis: trust – who maintains the platform long-term? (EI04).",
+      "platforms": "Versioned, visible review history on the OEP (Uller, 2023).",
+      "literature": "Jöns and Bungard (2018); Uller (2023)."
     },
-    "feasibility": {
-      "effort": "Low",
-      "service_controllable": "Yes",
-      "notes": "Low effort (existing tools)."
+    "application_nfdi4energy": "All services.",
+    "previous_ids": [
+      "M33"
+    ],
+    "references": [
+      {
+        "label": "Jöns and Bungard (2018)",
+        "url": "https://doi.org/10.1007/978-3-658-20759-5"
+      }
+    ]
+  },
+  {
+    "id": "M32",
+    "title": "Periodic user surveys and interviews",
+    "function": "Feedback",
+    "category": "FE",
+    "target_behaviours": [
+      "T4"
+    ],
+    "target_groups": [
+      "R-U",
+      "R-P",
+      "CIT"
+    ],
+    "lifecycle_phases": [
+      "Planning",
+      "Production",
+      "Analysis",
+      "Storage",
+      "Access",
+      "Re-Use"
+    ],
+    "description": "Users should be asked regularly about their satisfaction, needs and motivation, and about their awareness and assessment of incentive mechanisms.",
+    "theoretical_foundation": "Motivation changes over time, so one-off measurement is insufficient (Rotman et al., 2012).",
+    "sources": {
+      "interviews": "Interview study of Measure 1.1 as baseline.",
+      "platforms": "–",
+      "literature": "NFDI4Energy proposal, Tasks 1.2.2 and 1.2.4; Rotman et al. (2012); Levontin et al. (2018); Schöps (2021); Jöns and Bungard (2018)."
     },
-    "application_nfdi4energy": "Competence, Resources and Training Materials, NFDI4Energy service roadmap.",
-    "risks": "Popularity bias; disappointment if voted items are not implemented."
+    "application_nfdi4energy": "All services; evaluation in D1.2.4.1.",
+    "previous_ids": [
+      "M34"
+    ],
+    "references": [
+      {
+        "label": "Jöns and Bungard (2018)",
+        "url": "https://doi.org/10.1007/978-3-658-20759-5"
+      },
+      {
+        "label": "NFDI4Energy proposal",
+        "url": "https://doi.org/10.5281/zenodo.6772013"
+      },
+      {
+        "label": "Rotman et al. (2012)",
+        "url": "https://doi.org/10.1145/2145204.2145238"
+      }
+    ]
   },
   {
     "id": "M33",
-    "title": "Feedback response and status transparency",
-    "short_name": "Feedback response and status transparency",
-    "function": "Feedback",
-    "category": "FV",
-    "incentive_logic": "–",
-    "reward_type": "–",
-    "feedback_form": "Delayed",
-    "target_behaviours": [
-      "T4"
-    ],
-    "target_groups": [
-      "R-U",
-      "R-P",
-      "CIT"
-    ],
-    "lifecycle_phases": [
-      "Planning",
-      "Production",
-      "Analysis",
-      "Storage",
-      "Access",
-      "Re-Use"
-    ],
-    "channel": "Status pages, changelog, notifications to feedback givers",
-    "description": "Every feedback channel has defined responsibilities and response times; feedback givers are informed about the status of their input, and a public changelog shows what was changed based on community feedback ('you said – we did').",
-    "theoretical_foundation": "Perceived efficacy of giving feedback; trust in data quality and in the services' long-term commitment.",
-    "sources": {
-      "interviews": "EI10 (visible responses by an admin create the feeling of quality control). Challenge analysis: trust – who maintains the platform long-term? (EI04).",
-      "platforms": "Versioned, visible review history on the OEP (Uller 2023).",
-      "literature": "Jöns and Bungard (2018): effectiveness of feedback depends on timeliness, directness and transparent goals; Uller (2023): versioning and history as requirement."
-    },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Supported by organisational feedback research and interview statements; specific evaluation missing."
-    },
-    "feasibility": {
-      "effort": "Low",
-      "service_controllable": "Yes",
-      "notes": "Low effort technically; requires organisational commitment (service owners)."
-    },
-    "application_nfdi4energy": "All services.",
-    "risks": "Promises that cannot be kept; visible backlog may signal neglect."
-  },
-  {
-    "id": "M34",
-    "title": "Periodic user surveys and interviews (incl. motivation measurement)",
-    "short_name": "Periodic user surveys and interviews",
+    "title": "Usage analytics as implicit feedback",
     "function": "Feedback",
     "category": "FE",
-    "incentive_logic": "–",
-    "reward_type": "–",
-    "feedback_form": "Delayed, aggregated",
-    "target_behaviours": [
-      "T4"
-    ],
-    "target_groups": [
-      "R-U",
-      "R-P",
-      "CIT"
-    ],
-    "lifecycle_phases": [
-      "Planning",
-      "Production",
-      "Analysis",
-      "Storage",
-      "Access",
-      "Re-Use"
-    ],
-    "channel": "Online survey, interviews, workshops",
-    "description": "Regular structured surveys and expert interviews capture satisfaction, needs, awareness and assessment of incentive mechanisms (e.g. 'already used / known but not used / unknown' plus Likert ratings) and, for participant-based offerings, motivation profiles using validated questionnaires.",
-    "theoretical_foundation": "Systematic evaluation; motives change over time, so one-off measurement is insufficient.",
-    "sources": {
-      "interviews": "Interview study of M1.1 as baseline.",
-      "platforms": "–",
-      "literature": "NFDI4Energy proposal, Tasks 1.2.2 and 1.2.4; M1.2 working material (survey design for incentives); Schöps (2021): questionnaire by Levontin et al. (2018) suitable for systematic motivation measurement; Rotman et al. (2012): motivation changes over time; Jöns and Bungard (2018): survey instruments."
-    },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Established evaluation method; validity depends on response rates and sampling."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort; planned within Measure 1.2."
-    },
-    "application_nfdi4energy": "All services; evaluation in D1.2.4.1.",
-    "risks": "Survey fatigue in the community; self-selection of respondents."
-  },
-  {
-    "id": "M35",
-    "title": "Usage analytics as implicit feedback (monitoring KPIs)",
-    "short_name": "Usage analytics as implicit feedback",
-    "function": "Feedback",
-    "category": "FE",
-    "incentive_logic": "–",
-    "reward_type": "–",
-    "feedback_form": "Aggregated, delayed",
     "target_behaviours": [
       "T3"
     ],
@@ -1429,63 +1205,22 @@
       "Access",
       "Re-Use"
     ],
-    "channel": "Analytics back end, dashboards for operators",
-    "description": "Quantitative and qualitative usage indicators (visits, searches without results, drop-offs in upload workflows, downloads, returning users) provide implicit feedback on where services fail or succeed and are used to evaluate incentive mechanisms.",
-    "theoretical_foundation": "Behavioural data complement stated feedback; basis for evaluating mechanisms (e.g. before/after comparisons).",
+    "description": "Usage data such as visits, searches without results, aborted uploads or returning users should be analysed as implicit feedback on where services succeed or fail.",
+    "theoretical_foundation": "",
     "sources": {
       "interviews": "–",
       "platforms": "Service monitoring (M1.2 working material).",
       "literature": "NFDI4Energy proposal, Task 1.2.2 (D1.2.2.1, D1.2.2.2)."
     },
-    "evidence": {
-      "level": "Moderate",
-      "rationale": "Standard practice; its value as evaluation basis is high, but it does not itself motivate users."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Yes",
-      "notes": "Medium effort; partly implemented in Task 1.2.2. Data protection: privacy-friendly analytics, consent, aggregation."
-    },
     "application_nfdi4energy": "All services.",
-    "risks": "Over-interpretation of metrics; privacy concerns; focus on what is measurable."
-  },
-  {
-    "id": "M36",
-    "title": "Cost-free and sustainable hosting guarantee",
-    "short_name": "Cost-free and sustainable hosting guarantee",
-    "function": "Incentive",
-    "category": "U",
-    "incentive_logic": "Cost-reducing",
-    "reward_type": "Service",
-    "feedback_form": "–",
-    "target_behaviours": [
-      "T1"
+    "previous_ids": [
+      "M35"
     ],
-    "target_groups": [
-      "R-P"
-    ],
-    "lifecycle_phases": [
-      "Storage",
-      "Access"
-    ],
-    "channel": "Terms of service, website",
-    "description": "Clear commitment that depositing and accessing artefacts is free of charge and that long-term availability is ensured (preservation policy, continuity beyond the project lifetime).",
-    "theoretical_foundation": "Cost reduction and trust: uncertainty about costs or continuity deters contributions.",
-    "sources": {
-      "interviews": "EI03 (storage should be long-term, free of charge and findable; a repository was not used because it was only free for a limited time). Challenge analysis: who maintains the platform long-term (EI04); maintenance of interfaces requires permanent resources (EI16).",
-      "platforms": "Generic repositories such as Zenodo offer free deposit.",
-      "literature": "NFDI4Energy proposal: sustainable growth beyond the project lifetime (Measure 1.2)."
-    },
-    "evidence": {
-      "level": "Weak",
-      "rationale": "Single interview statement plus recurring trust concerns; no behavioural evidence."
-    },
-    "feasibility": {
-      "effort": "Medium",
-      "service_controllable": "Partly",
-      "notes": "Requires a sustainability concept of the consortium; partly outside the control of individual services."
-    },
-    "application_nfdi4energy": "Cross-cutting (NFDI4Energy sustainability strategy).",
-    "risks": "Commitments that cannot be honoured damage trust; storage limits are needed for large data."
+    "references": [
+      {
+        "label": "NFDI4Energy proposal",
+        "url": "https://doi.org/10.5281/zenodo.6772013"
+      }
+    ]
   }
 ]

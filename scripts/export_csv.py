@@ -11,22 +11,18 @@ def join(v):
     return "; ".join(v) if isinstance(v, list) else v
 
 mechs = json.loads((DATA / "mechanisms.json").read_text(encoding="utf-8"))
-cols = ["id", "title", "function", "category", "incentive_logic", "reward_type", "feedback_form",
-        "target_behaviours", "target_groups", "lifecycle_phases", "channel", "description",
-        "theoretical_foundation", "sources_interviews", "sources_platforms", "sources_literature",
-        "evidence_level", "evidence_rationale", "effort", "service_controllable", "feasibility_notes",
-        "application_nfdi4energy", "risks"]
+cols = ["id", "title", "function", "category", "target_behaviours", "target_groups", "lifecycle_phases",
+        "description", "theoretical_foundation", "sources_interviews", "sources_platforms",
+        "sources_literature", "reference_links", "application_nfdi4energy", "previous_ids"]
 with open(DATA / "mechanisms.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f)
     w.writerow(cols)
     for m in mechs:
-        w.writerow([m["id"], m["title"], m["function"], m["category"], m["incentive_logic"], m["reward_type"],
-                    m["feedback_form"], join(m["target_behaviours"]), join(m["target_groups"]),
-                    join(m["lifecycle_phases"]), m["channel"], m["description"], m["theoretical_foundation"],
-                    m["sources"]["interviews"], m["sources"]["platforms"], m["sources"]["literature"],
-                    m["evidence"]["level"], m["evidence"]["rationale"], m["feasibility"]["effort"],
-                    m["feasibility"]["service_controllable"], m["feasibility"]["notes"],
-                    m["application_nfdi4energy"], m["risks"]])
+        w.writerow([m["id"], m["title"], m["function"], m["category"], join(m["target_behaviours"]),
+                    join(m["target_groups"]), join(m["lifecycle_phases"]), m["description"],
+                    m["theoretical_foundation"], m["sources"]["interviews"], m["sources"]["platforms"],
+                    m["sources"]["literature"], join([r["url"] for r in m["references"]]),
+                    m["application_nfdi4energy"], join(m["previous_ids"])])
 
 raw = json.loads((DATA / "raw_items.json").read_text(encoding="utf-8"))
 with open(DATA / "raw_items.csv", "w", newline="", encoding="utf-8") as f:

@@ -62,14 +62,14 @@ footer{margin:40px 0 30px;color:var(--muted);font-size:.82rem}
 <body>
 <header><div class="wrap">
 <h1>Incentive and Feedback Mechanisms</h1>
-<p>A catalogue of mechanisms that can increase contributions to and use of research data services and help services learn from their users. Compiled in NFDI4Energy Task 1.2.1 (Deliverable D1.2.1.1) from expert interviews, an analysis of existing platforms and the literature.</p>
+<p>A catalogue of 33 mechanisms that can increase contributions to and use of research data services and help services learn from their users. Compiled in NFDI4Energy Task 1.2.1 (Deliverable D1.2.1.1) from expert interviews, an analysis of existing platforms and the literature.</p>
 </div></header>
 <main class="wrap">
 <nav class="tabs" role="tablist">
 <button class="on" data-tab="mech">Mechanisms</button>
 <button data-tab="cat">Categories</button>
 <button data-tab="raw">Sources &amp; raw items</button>
-<button data-tab="about">Scales &amp; method</button>
+<button data-tab="about">Classification &amp; method</button>
 </nav>
 
 <section id="tab-mech">
@@ -78,15 +78,13 @@ footer{margin:40px 0 30px;color:var(--muted);font-size:.82rem}
 <label>Function<select id="f-function"></select></label>
 <label>Category<select id="f-category"></select></label>
 <label>Target group<select id="f-group"></select></label>
-<label>Evidence<select id="f-evidence"></select></label>
-<label>Effort<select id="f-effort"></select></label>
-<label>Service-controllable<select id="f-control"></select></label>
+<label>Lifecycle phase<select id="f-lc"></select></label>
 </div>
 <div class="bar"><span id="count"></span><span class="dl"><button id="reset">Reset filters</button> <a href="data/mechanisms.csv" download>CSV</a> <a href="data/mechanisms.json" download>JSON</a></span></div>
 <div class="tablebox"><table id="t">
 <thead><tr>
-<th data-k="id">ID</th><th data-k="short_name">Mechanism</th><th data-k="function">Function</th><th data-k="category">Cat.</th>
-<th data-k="target_groups" class="hide-sm">Target groups</th><th data-k="ev">Evidence</th><th data-k="ef">Effort</th><th data-k="sc">Control</th>
+<th data-k="id">ID</th><th data-k="title">Mechanism</th><th data-k="function">Function</th><th data-k="category">Cat.</th>
+<th data-k="target_groups" class="hide-sm">Target groups</th><th data-k="lifecycle_phases" class="hide-sm">Lifecycle phases</th>
 </tr></thead><tbody></tbody></table></div>
 </section>
 
@@ -100,20 +98,20 @@ footer{margin:40px 0 30px;color:var(--muted);font-size:.82rem}
 </section>
 
 <section id="tab-about" class="hidden prose">
-<h2>Scales</h2>
-<table><thead><tr><th>Criterion</th><th>Level</th><th>Definition</th></tr></thead><tbody>
-<tr><td rowspan="4">Evidence of effectiveness</td><td><span class="lv Strong">Strong</span></td><td>Experimental or quasi-experimental behavioural evidence for the mechanism with researchers or in research data services.</td></tr>
-<tr><td><span class="lv Moderate">Moderate</span></td><td>Experimental evidence from other settings, or consistent support from at least three independent sources, or correlational studies; no causal evidence for researchers.</td></tr>
-<tr><td><span class="lv Weak">Weak</span></td><td>Only single statements or conceptual proposals; no empirical evidence.</td></tr>
-<tr><td><span class="lv Unknown">Unknown</span></td><td>No evidence in the material.</td></tr>
-<tr><td>Effort</td><td>Low / Medium / High</td><td>Low = configuration of existing functionality, no new data model and no personal data; Medium = new feature or process with its own data model or ongoing editorial effort; High = user or profile management or personal data processing, permanent personnel, or external coordination. Estimated by the authors; to be validated with the service teams.</td></tr>
-<tr><td>Service-controllable</td><td>Yes / Partly / No</td><td>Whether NFDI4Energy services can implement the mechanism themselves, depend on external actors, or can only support it indirectly.</td></tr>
+<h2>Classification</h2>
+<p>Each mechanism is described by five attributes:</p>
+<table><thead><tr><th>Attribute</th><th>Values</th></tr></thead><tbody>
+<tr><td>Function</td><td>Incentive (motivates a behaviour) · Feedback (collects or returns information about artefacts or services) · Hybrid (both)</td></tr>
+<tr><td>Category</td><td>Dominant behavioural mechanism, see the tab “Categories” (R, G, S, E, CB, CT, M, N, FQ, FV, FE)</td></tr>
+<tr><td>Target behaviour</td><td>T1 Share artefacts · T2 Improve quality/metadata · T3 Use or re-use · T4 Give feedback · T5 Participate/collaborate · T6 Build RDM competence</td></tr>
+<tr><td>Target group</td><td>R-P researchers as providers · R-U researchers as users · DEV service operators · CIT citizens · IND industry · OTH other stakeholders (e.g. data journalists)</td></tr>
+<tr><td>Lifecycle phase</td><td>Planning · Production · Analysis · Storage · Access · Re-Use (<a href="https://ukdataservice.ac.uk/learning-hub/data-producer-support/foundations-of-research-data-management/data-lifecycle/">research data lifecycle, UK Data Service</a>)</td></tr>
 </tbody></table>
-<h2>Codes</h2>
-<p><b>Target behaviour:</b> T1 Share artefacts · T2 Improve quality/metadata · T3 Use or re-use · T4 Give feedback · T5 Participate/collaborate · T6 Build RDM competence</p>
-<p><b>Target group:</b> R-P researchers as providers · R-U researchers as users · DEV service operators · CIT citizens · IND industry · OTH other stakeholders (e.g. data journalists)</p>
+<p>Evidence of effectiveness, implementation effort and suitability for the individual services are not rated here; they are assessed together with the service teams in Deliverable D1.2.1.2.</p>
 <h2>Method in brief</h2>
-<p>(1) Extraction of raw items from coded interview segments (Measure 1.1), features of existing platforms and NFDI4Energy service concepts, and literature searches (Springer Link, IEEE Xplore, ACM Digital Library). (2) Consolidation of items relying on the same behavioural mechanism and touchpoint. (3) Internal review (42 → 36 mechanisms). (4) Assignment to eleven categories by dominant behavioural mechanism. Evidence ratings are the authors' classification of the available evidence, not measured effects. Full details are given in Deliverable D1.2.1.1.</p>
+<p>(1) Extraction of raw items from the Measure 1.1 interviews, features of existing platforms and NFDI4Energy service concepts, and literature searches (Springer Link, IEEE Xplore, ACM Digital Library). (2) Consolidation of items relying on the same behavioural mechanism. (3) Internal review. (4) Assignment to eleven categories. The theoretical foundation is only given where a specific study supports it.</p>
+<h2>Origin of the interview statements</h2>
+<p>Interviewees are referred to as EI01–EI16. The number corresponds to the transcript number in the Measure 1.1 MAXQDA project (e.g. EI04 = Transkript_04; EI06&amp;07 = the joint interview Transkript_06_07; there is no EI13) and to the interviewee IDs used in D1.1.4.1 (Kerker et al., 2024) and Hoffart et al. (2026). Statements were taken from the segments coded “Data Management &gt; Incentives” (78 segments, 13 transcripts) and “NFDI4Energy Platform &gt; Challenges” (117 segments, 14 transcripts); statements marked “challenge analysis” come from the latter code. References to “Need X” refer to the needs tables in D1.1.4.1.</p>
 <h2>Cite</h2>
 <p>NFDI4Energy (2026). <i>List of Incentive and Feedback Mechanisms</i> (D1.2.1.1). Licensed under CC BY 4.0.</p>
 </section>
@@ -122,45 +120,39 @@ footer{margin:40px 0 30px;color:var(--muted);font-size:.82rem}
 </main>
 
 <script>
-const LV={Strong:0,Moderate:1,Weak:2,Unknown:3,Low:0,Medium:1,High:2,Yes:0,Partly:1,No:2};
 let M=[],C=[],RAW=[],CAT={},sortK='id',sortDir=1,openId=null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const lv=v=>`<span class="lv ${esc(v)}">${esc(v)}</span>`;
-const get=(m,k)=>k==='ev'?m.evidence.level:k==='ef'?m.feasibility.effort:k==='sc'?m.feasibility.service_controllable:m[k];
+const get=(m,k)=>Array.isArray(m[k])?m[k].join(', '):m[k];
 
 function opts(sel,vals,all='All'){sel.innerHTML=`<option value="">${all}</option>`+vals.map(v=>Array.isArray(v)?v:[v,v]).map(v=>`<option value="${esc(v[0])}">${esc(v[1])}</option>`).join('')}
 
 function filtered(){
-  const q=$('#f-q').value.trim().toLowerCase(),fn=$('#f-function').value,ca=$('#f-category').value,gr=$('#f-group').value,
-        ev=$('#f-evidence').value,ef=$('#f-effort').value,sc=$('#f-control').value;
+  const q=$('#f-q').value.trim().toLowerCase(),fn=$('#f-function').value,ca=$('#f-category').value,gr=$('#f-group').value,lc=$('#f-lc').value;
   return M.filter(m=>(!fn||m.function===fn)&&(!ca||m.category===ca)&&(!gr||m.target_groups.includes(gr))&&
-    (!ev||m.evidence.level===ev)&&(!ef||m.feasibility.effort===ef)&&(!sc||m.feasibility.service_controllable===sc)&&
-    (!q||JSON.stringify(m).toLowerCase().includes(q)));
+    (!lc||m.lifecycle_phases.includes(lc))&&(!q||JSON.stringify(m).toLowerCase().includes(q)));
 }
+function linkify(t,refs){let h=esc(t);(refs||[]).forEach(r=>{const a=`<a href="${esc(r.url)}" target="_blank" rel="noopener">`;
+  [r.label,r.label.replace(/ \((\d{4})\)$/,', $1')].forEach((l,i)=>{if(i&&l===r.label)return;l=esc(l);h=h.split(l).join(a+l+'</a>')})});return h}
 function detail(m){
   const s=m.sources, src=[['Interviews',s.interviews],['Platforms/services',s.platforms],['Literature',s.literature]].filter(x=>x[1]&&x[1]!=='–')
-    .map(x=>`<p><b>${x[0]}:</b> ${esc(x[1])}</p>`).join('');
+    .map(x=>`<p><b>${x[0]}:</b> ${linkify(x[1],m.references)}</p>`).join('');
   const raws=RAW.filter(r=>r.mechanisms.includes(m.id)).length;
-  return `<tr class="detail"><td colspan="8"><dl class="dgrid">
+  return `<tr class="detail"><td colspan="6"><dl class="dgrid">
   <dt>${esc(m.id)}</dt><dd><b>${esc(m.title)}</b></dd>
   <dt>Description</dt><dd>${esc(m.description)}</dd>
-  <dt>Classification</dt><dd>${esc(m.function)} · ${esc(m.category)} – ${esc(CAT[m.category]?.name)} · Logic: ${esc(m.incentive_logic)} · Reward type: ${esc(m.reward_type)} · Feedback form: ${esc(m.feedback_form)}<br>
+  <dt>Classification</dt><dd>${esc(m.function)} · ${esc(m.category)} – ${esc(CAT[m.category]?.name)}<br>
   Target behaviour: ${m.target_behaviours.map(x=>`<span class="chip">${esc(x)}</span>`).join('')} Target groups: ${m.target_groups.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}<br>
-  Lifecycle: ${esc(m.lifecycle_phases.join(', '))} · Channel: ${esc(m.channel)}</dd>
-  <dt>Theoretical foundation</dt><dd>${esc(m.theoretical_foundation)}</dd>
+  Lifecycle: ${esc(m.lifecycle_phases.join(', '))}</dd>
+  ${m.theoretical_foundation?`<dt>Theoretical foundation</dt><dd>${linkify(m.theoretical_foundation,m.references)}</dd>`:''}
   <dt>Sources</dt><dd>${src}<p style="color:var(--muted)">${raws} raw item(s) assigned – see “Sources &amp; raw items”.</p></dd>
-  <dt>Evidence of effectiveness</dt><dd>${lv(m.evidence.level)} ${esc(m.evidence.rationale)}</dd>
-  <dt>Feasibility</dt><dd>Effort ${lv(m.feasibility.effort)} · Service-controllable ${lv(m.feasibility.service_controllable)}<br>${esc(m.feasibility.notes)}</dd>
-  <dt>Application in NFDI4Energy</dt><dd>${esc(m.application_nfdi4energy)}</dd>
-  <dt>Risks</dt><dd>${esc(m.risks)}</dd></dl></td></tr>`;
+  <dt>Application in NFDI4Energy</dt><dd>${esc(m.application_nfdi4energy)}</dd></dl></td></tr>`;
 }
 function render(){
-  const rows=filtered().sort((a,b)=>{let x=get(a,sortK),y=get(b,sortK);
-    if(x in LV&&y in LV){x=LV[x];y=LV[y]} else {x=String(x);y=String(y)} return (x>y?1:x<y?-1:0)*sortDir});
+  const rows=filtered().sort((a,b)=>{const x=String(get(a,sortK)),y=String(get(b,sortK));return (x>y?1:x<y?-1:0)*sortDir});
   $('#t tbody').innerHTML=rows.map(m=>`<tr class="row${m.id===openId?' open':''}" data-id="${m.id}" tabindex="0">
-   <td>${m.id}</td><td>${esc(m.short_name)}</td><td>${esc(m.function)}</td><td title="${esc(CAT[m.category]?.name)}">${esc(m.category)}</td>
-   <td class="hide-sm">${esc(m.target_groups.join(', '))}</td><td>${lv(m.evidence.level)}</td><td>${lv(m.feasibility.effort)}</td><td>${lv(m.feasibility.service_controllable)}</td></tr>`
+   <td>${m.id}</td><td>${esc(m.title)}</td><td>${esc(m.function)}</td><td title="${esc(CAT[m.category]?.name)}">${esc(m.category)}</td>
+   <td class="hide-sm">${esc(m.target_groups.join(', '))}</td><td class="hide-sm">${esc(m.lifecycle_phases.join(', '))}</td></tr>`
    +(m.id===openId?detail(m):'')).join('');
   $('#count').textContent=`${rows.length} of ${M.length} mechanisms`;
   document.querySelectorAll('#t th').forEach(th=>th.setAttribute('aria-sort',th.dataset.k===sortK?(sortDir>0?'ascending':'descending'):'none'));
@@ -175,7 +167,7 @@ function renderRaw(){
 }
 function tab(t){document.querySelectorAll('nav.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===t));
   ['mech','cat','raw','about'].forEach(x=>$('#tab-'+x).classList.toggle('hidden',x!==t));}
-function open(id){tab('mech');openId=id;['#f-q','#f-function','#f-category','#f-group','#f-evidence','#f-effort','#f-control'].forEach(s=>$(s).value='');render();
+function open(id){tab('mech');openId=id;['#f-q','#f-function','#f-category','#f-group','#f-lc'].forEach(s=>$(s).value='');render();
   const r=document.querySelector(`tr[data-id="${id}"]`);r&&r.scrollIntoView({block:'center'});}
 function writeHash(){try{history.replaceState(null,'',openId?'#'+openId:location.pathname+location.search)}catch(e){}}
 
@@ -184,17 +176,17 @@ Promise.all(['data/mechanisms.json','data/categories.json','data/raw_items.json'
   opts($('#f-function'),['Incentive','Feedback','Hybrid']);
   opts($('#f-category'),c.map(x=>[x.code,`${x.code} – ${x.name}`]));
   opts($('#f-group'),[['R-P','R-P – researchers as providers'],['R-U','R-U – researchers as users'],['DEV','DEV – service operators'],['CIT','CIT – citizens'],['IND','IND – industry'],['OTH','OTH – other stakeholders']]);
-  opts($('#f-evidence'),['Strong','Moderate','Weak','Unknown']);opts($('#f-effort'),['Low','Medium','High']);opts($('#f-control'),['Yes','Partly','No']);
+  opts($('#f-lc'),['Planning','Production','Analysis','Storage','Access','Re-Use']);
   opts($('#r-type'),[...new Set(r.map(x=>x.source_type))]);
   $('#cards').innerHTML=c.map(x=>`<div class="card"><h3><span class="code">${x.code}</span> ${esc(x.name)}</h3>
     <div style="font-size:.8rem;color:var(--muted)">${x.type} · ${x.mechanisms.length} mechanism(s)</div><p>${esc(x.description)}</p>
-    <p>${x.mechanisms.map(id=>`<a data-open="${id}">${id} ${esc(CAT&&M.find(z=>z.id===id).short_name)}</a>`).join('<br>')}</p></div>`).join('');
+    <p>${x.mechanisms.map(id=>`<a data-open="${id}">${id} ${esc(M.find(z=>z.id===id).title)}</a>`).join('<br>')}</p></div>`).join('');
   const h=location.hash.slice(1); if(/^M\d\d$/.test(h)) open(h); else render();
   renderRaw();
 }).catch(e=>{$('#count').textContent='Could not load data ('+e.message+'). Open the page via a web server or GitHub Pages.'});
 
 document.querySelectorAll('.filters select,.filters input').forEach(el=>el.addEventListener('input',()=>{el.id.startsWith('r-')?renderRaw():render()}));
-$('#reset').onclick=()=>{['#f-q','#f-function','#f-category','#f-group','#f-evidence','#f-effort','#f-control'].forEach(s=>$(s).value='');openId=null;render()};
+$('#reset').onclick=()=>{['#f-q','#f-function','#f-category','#f-group','#f-lc'].forEach(s=>$(s).value='');openId=null;render()};
 document.querySelectorAll('#t th').forEach(th=>th.onclick=()=>{sortDir=sortK===th.dataset.k?-sortDir:1;sortK=th.dataset.k;render()});
 $('#t tbody').addEventListener('click',e=>{const r=e.target.closest('tr.row');if(!r)return;openId=openId===r.dataset.id?null:r.dataset.id;render()});
 $('#t tbody').addEventListener('keydown',e=>{if(e.key==='Enter'){const r=e.target.closest('tr.row');if(r){openId=openId===r.dataset.id?null:r.dataset.id;render()}}});
